@@ -3769,5 +3769,30 @@
   },
   "src": null,
   "family": null
+ },
+ {
+  "id": "20261128_b3d",
+  "kind": "reel",
+  "container_id": "17920299783541034",
+  "slot_local": "12:47",
+  "slot_utc": "2026-11-28T17:47:00Z",
+  "caption": "Container on hold and the certificate came from the factory? Look at who issued it.\nSay I import BAG-24-KID, a kids' backpack. Under 16 CFR 1110.7(a), when an imported product needs a certificate, the importer must issue it.\nThe certificate must also list where and when the product was tested, and by which lab (1110.11(a)(6)).\nA fixed file usually helps. It doesn't guarantee a release.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#importing #productcompliance #cpsc #amazonseller",
+  "first_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
+  "created_at": "2026-11-28T17:20:53Z",
+  "status": "pending",
+  "reel": "reels/20261128_b3d",
+  "date": "2026-11-28",
+  "pillar": "blocked",
+  "cta": "gaplist",
+  "arms": {
+   "hook": "question",
+   "opener": "kicker",
+   "length": "long",
+   "voice": "ava",
+   "cta_mode": "playbook",
+   "slot": "1247"
+  },
+  "src": "ig_20261128_blocked_3d",
+  "family": null
  }
 ]
