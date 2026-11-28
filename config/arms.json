@@ -1,57 +1,80 @@
 {
-  "_doc": "Factorized bandit: each factor is learned independently (Thompson sampling). Calendar pillar is NOT a factor; it follows the playbook calendar.",
-  "factors": {
-    "hook": {
-      "pain_quote": "Open with a customer's own words from the playbook/site pain quotes, reworded as 'say a seller...'.",
-      "question": "Open with a direct yes/no question the target seller would answer 'yes' to.",
-      "myth": "Open by naming a common belief and flipping it (only with a verified source).",
-      "cost": "Open with the cost of waiting (held container, suppressed listing, missed launch). No invented numbers; only prices/dates from the site or verified sources.",
-      "callout": "First three spoken words name the viewer ('Amazon seller importing toys?', 'Shipping kids' products into the US?'), then the problem. See ops/HOOKS.md.",
-      "consequence": "Open on the end state first ('Listing suppressed.', 'Container on hold.'), then rewind to the one file gap that caused it ('Say a seller...'). See ops/HOOKS.md."
-    },
-    "opener": {
-      "slam": "Engine meta.opener 'slam': stamp lands at 0.15 s with a punch; stamp word = the hook's verdict (BLOCKED, ON HOLD, MYTH, WRONG). First VO line <= 7 words.",
-      "kicker": "Engine meta.opener 'kicker': meta.kicker (2-4 words, <= 22 chars) fills the screen for the first second and the first VO words say it; scene 1 dur >= 3 s."
-    },
-    "length": {
-      "short": "Total 18-20 s, 45-52 spoken words.",
-      "long": "Total 22-24 s, 55-62 spoken words."
-    },
-    "voice": {
-      "andrew": "en-US-AndrewNeural",
-      "ava": "en-US-AvaNeural"
-    },
-    "cta_mode": {
-      "playbook": "Use the calendar's CTA set (GAP LIST or FINDER) exactly.",
-      "comment": "Use the COMMENT set: viewers comment the keyword and get the link by DM (per-reel tracked)."
-    },
-    "slot": {
-      "0847": "08:47 America/New_York",
-      "0947": "09:47 America/New_York",
-      "1047": "10:47 America/New_York",
-      "1147": "11:47 America/New_York",
-      "1247": "12:47 America/New_York",
-      "1347": "13:47 America/New_York",
-      "1447": "14:47 America/New_York",
-      "1547": "15:47 America/New_York",
-      "1647": "16:47 America/New_York",
-      "1747": "17:47 America/New_York"
-    }
+ "_doc": "Factorized bandit: each factor is learned independently (Thompson sampling). Calendar pillar is NOT a factor; it follows the playbook calendar.",
+ "factors": {
+  "hook": {
+   "pain_quote": "Open with a customer's own words from the playbook/site pain quotes, reworded as 'say a seller...'.",
+   "question": "Open with a direct yes/no question the target seller would answer 'yes' to.",
+   "myth": "Open by naming a common belief and flipping it (only with a verified source).",
+   "cost": "Open with the cost of waiting (held container, suppressed listing, missed launch). No invented numbers; only prices/dates from the site or verified sources.",
+   "callout": "First three spoken words name the viewer ('Amazon seller importing toys?', 'Shipping kids' products into the US?'), then the problem. See ops/HOOKS.md.",
+   "consequence": "Open on the end state first ('Listing suppressed.', 'Container on hold.'), then rewind to the one file gap that caused it ('Say a seller...'). See ops/HOOKS.md.",
+   "listicle": "Warning + number, as in the top importer/Amazon-seller reels (research 2026-11-28: 190k-330k views): 'Importing kids' products? 3 things your certificate must say.' / 'Before your next shipment, check these 3 lines.' 2-3 numbered items, each one a verified eCFR fact shown as its own on-screen beat; 'Save this' allowed. No invented counts or results."
   },
-  "calendar": {
-    "Mon": {"pillar": "blocked", "cta": "gaplist"},
-    "Tue": {"pillar": "finder", "cta": "finder"},
-    "Wed": {"pillar": "gap", "cta": "gaplist"},
-    "Thu": {"pillar": "deadline", "cta": "finder_or_gaplist", "_note": "Finder for CPSC rule changes, Gap list for FCC"},
-    "Fri": {"pillar": "myth", "cta": "gaplist"},
-    "Sat": {"pillar": "finder", "cta": "finder"},
-    "Sun": {"pillar": "cost", "cta": "gaplist"}
+  "opener": {
+   "slam": "Engine meta.opener 'slam': stamp lands at 0.15 s with a punch; stamp word = the hook's verdict (BLOCKED, ON HOLD, MYTH, WRONG). First VO line <= 7 words.",
+   "kicker": "Engine meta.opener 'kicker': meta.kicker (2-4 words, <= 22 chars) fills the screen for the first second and the first VO words say it; scene 1 dur >= 3 s."
   },
-  "learning": {
-    "half_life_days": 21,
-    "min_explore": 0.2,
-    "winner_prob": 0.8,
-    "winner_min_n": 4,
-    "min_age_hours": 48
+  "length": {
+   "short": "Total 18-20 s, 45-52 spoken words.",
+   "long": "Total 22-24 s, 55-62 spoken words."
+  },
+  "voice": {
+   "andrew": "en-US-AndrewNeural",
+   "ava": "en-US-AvaNeural"
+  },
+  "cta_mode": {
+   "playbook": "Use the calendar's CTA set (GAP LIST or FINDER) exactly.",
+   "comment": "Use the COMMENT set: viewers comment the keyword and get the link by DM (per-reel tracked)."
+  },
+  "slot": {
+   "0847": "08:47 America/New_York",
+   "0947": "09:47 America/New_York",
+   "1047": "10:47 America/New_York",
+   "1147": "11:47 America/New_York",
+   "1247": "12:47 America/New_York",
+   "1347": "13:47 America/New_York",
+   "1447": "14:47 America/New_York",
+   "1547": "15:47 America/New_York",
+   "1647": "16:47 America/New_York",
+   "1747": "17:47 America/New_York"
   }
+ },
+ "calendar": {
+  "Mon": {
+   "pillar": "blocked",
+   "cta": "gaplist"
+  },
+  "Tue": {
+   "pillar": "finder",
+   "cta": "finder"
+  },
+  "Wed": {
+   "pillar": "gap",
+   "cta": "gaplist"
+  },
+  "Thu": {
+   "pillar": "deadline",
+   "cta": "finder_or_gaplist",
+   "_note": "Finder for CPSC rule changes, Gap list for FCC"
+  },
+  "Fri": {
+   "pillar": "myth",
+   "cta": "gaplist"
+  },
+  "Sat": {
+   "pillar": "finder",
+   "cta": "finder"
+  },
+  "Sun": {
+   "pillar": "cost",
+   "cta": "gaplist"
+  }
+ },
+ "learning": {
+  "half_life_days": 21,
+  "min_explore": 0.2,
+  "winner_prob": 0.8,
+  "winner_min_n": 4,
+  "min_age_hours": 48
+ }
 }

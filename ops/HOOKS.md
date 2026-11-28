@@ -170,3 +170,17 @@ What the winner did, and what every reel copies from now on (inside the plan's a
    start to end. Still framed as "Say a seller…" (scene 1 note or VO line 2), still fictional SKUs, still no
    promises. The presenter is never named and never speaks as an M&Z expert.
 3. Keep the kicker frame short (product + "?"), and keep the length rule; the winner was 20 s.
+
+## Research 2026-11-28 (ScrapeCreators, research/social_20261128/REPORT.md) — new arm `listicle`
+What gets 60k–330k views next to our audience (importers, China sourcing, Amazon sellers), first lines from transcripts:
+- "Before you send the money to Chinese suppliers, these four critical points you must know. Save the video first." (331k, TikTok)
+- "Stop buying from China until you know these five shipping terms." (192k, IG; CTA "comment sourcing")
+- "Importing from China? Avoid these 3 costly mistakes." (230k, TikTok)
+- "Major problem for Amazon sellers who source products from <named supplier>…" (72k, TikTok; named news)
+Pattern: warning + a number in the first 5 words, a numbered list, each item one beat on screen, "save this".
+Our truth-safe versions (hookscore 2026-11-28): "Before your next container ships, check 3 lines." 81 ·
+"Save this before your next shipment from China." 81 · "Before you pay the factory, ask for these 3 things." 81 ·
+"Your factory's certificate? Check these 3 things first." 65. The 3 items must each be a verified eCFR line
+(e.g. 1110.11(a)(1) product ID, (a)(2) each rule listed, (a)(6) test date/place/lab; 1110.7(a) importer issues).
+Test: the arm is in config/arms.json; the learner gives it the prior of an average reel, so it is tried early
+(2026-11-29 plan picked it). Compare skip rate and avg watch time against the other hooks in the Sunday report.
