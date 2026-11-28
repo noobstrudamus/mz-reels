@@ -40,8 +40,8 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .grad{position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(rgba(6,10,24,.82),rgba(6,10,24,0))}
 .logo{position:absolute;left:64px;top:70px;font:800 34px A;color:#fff;letter-spacing:1px}.logo small{font:600 18px P;letter-spacing:5px;margin-left:10px;opacity:.85}
 .h{position:absolute;left:64px;right:64px;top:170px;font:800 84px/1.02 A;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.5)}
-.s{position:absolute;left:64px;right:64px;top:SUBTOPpx;font:500 40px/1.3 P;color:#f3f0e6;text-shadow:0 2px 12px rgba(0,0,0,.6)}
-.c{position:absolute;left:64px;top:CITETOPpx;font:800 28px J;color:#9fd3ff}
+.s{position:absolute;left:64px;right:64px;top:SUBTOPpx;font:500 40px/1.3 P;color:#f3f0e6;text-shadow:0 2px 12px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.9)}
+.c{position:absolute;left:64px;top:CITETOPpx;font:800 28px J;color:#9fd3ff;background:rgba(6,10,24,.82);padding:8px 14px;border-radius:10px}
 .band{position:absolute;left:48px;bottom:250px;background:#ffcf3f;border-radius:22px;padding:16px 26px;font:800 38px A;color:#14161c}
 .band span{font:700 26px P;margin-left:14px}
 .foot{position:absolute;left:64px;bottom:200px;font:500 22px P;color:#e8e8e8;opacity:.85}

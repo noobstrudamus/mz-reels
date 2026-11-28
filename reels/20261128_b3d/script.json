@@ -1,0 +1,60 @@
+{
+ "id": "20261128_b3d",
+ "format": "blender3d",
+ "vo": [
+  "Container on hold? Check who issued the certificate.",
+  "Say I import kids' backpacks. The factory sends me its own certificate.",
+  "But for imports that need one, the importer must issue the certificate.",
+  "So I issue my own, with where and when it was tested.",
+  "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
+ ],
+ "caps": [
+  [
+   "Container on hold?",
+   "Check who issued the certificate.",
+   ""
+  ],
+  [
+   "“Factory certified.”",
+   "Say I import kids' backpacks.",
+   ""
+  ],
+  [
+   "The importer issues it.",
+   "For imports that need a certificate.",
+   "16 CFR 1110.7(a)"
+  ],
+  [
+   "So I issue my own.",
+   "With where and when it was tested, and by which lab.",
+   "16 CFR 1110.11(a)(6)"
+  ]
+ ],
+ "cta": [
+  "Blocked right now?",
+  "Forward the notice.",
+  "Get your gap list in 24 hours.",
+  "mzconsulting.agency"
+ ],
+ "caption": "Container on hold and the certificate came from the factory? Look at who issued it.\nSay I import BAG-24-KID, a kids' backpack. Under 16 CFR 1110.7(a), when an imported product needs a certificate, the importer must issue it.\nThe certificate also lists where and when the product was tested, and by which lab (1110.11(a)(6)).\nA fixed file usually helps. It doesn't guarantee a release.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#importing #productcompliance #cpsc #amazonseller",
+ "pinned_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
+ "tracking_link": "https://mzconsulting.agency/?src=ig_20261128_blocked_3d#contact",
+ "sources": [
+  {
+   "id": "S1",
+   "claim": "For an imported finished product that must be accompanied by a certificate, the importer is the finished product certifier that must issue it",
+   "section": "16 CFR 1110.7(a)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.7",
+   "quote": "(a) Imports. Except as otherwise provided in a specific rule, ban, standard, or regulation enforced by CPSC, for a finished product manufactured outside of the United States that must be accompanied by a certificate as set forth in § 1110.5, the importer, as defined in this part, is the finished product certifier that must issue a finished product certificate that meets the requirements of this part.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S2",
+   "claim": "The certificate gives the most recent date and place of testing, including the testing party's name",
+   "section": "16 CFR 1110.11(a)(6)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "(6) Provide the most recent date and place(s) (including for each third party conformity assessment body or other party on whose testing the finished product certificate depends, the name, street address, city, state or province, country or administrative region, email address, and telephone number) where the finished product(s) were tested for compliance with the rule(s), ban(s), standard(s), or regulation(s) cited in § 1110.11(a)(4).",
+   "as_of": "2026-11-18"
+  }
+ ]
+}

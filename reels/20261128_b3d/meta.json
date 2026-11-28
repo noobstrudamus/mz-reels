@@ -1,0 +1,17 @@
+{
+ "id": "20261128_b3d",
+ "date": "2026-11-28",
+ "pillar": "blocked",
+ "cta": "gaplist",
+ "format": "blender3d",
+ "world": "blender_dock",
+ "arms": {
+  "hook": "question",
+  "opener": "kicker",
+  "length": "long",
+  "voice": "ava",
+  "cta_mode": "playbook",
+  "slot": "1247"
+ },
+ "note": "Mert 2026-11-28: publish the Blender 3D reel in place of 20261128_finder (owner override of the 14-day topic rule: same claim as 20261127_myth)"
+}

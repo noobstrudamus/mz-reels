@@ -240,3 +240,22 @@ table runs out (after 2027-01-14), extend it with the same rule, ordered by skip
 - Blender: `pip install bpy` (Blender 5.3, headless, Cycles CPU). Blender skills are in `.claude/skills/` (rendering,
   lighting, materials, camera-cinematography, ...). Example 3D B-roll: `python3 engine/blender/fixture_test.py OUT [--anim]`
   (generic test fixture + bead, 1080x1920; still ~1 min, 60-frame clip ~1 h on CPU). No real logos, seals or place names.
+
+## Reel format: Blender 3D (DEFAULT since 2026-11-28, Mert: "bundan sonra böyle videolar yayınlayacaksın")
+Every reel is now a Blender 3D reel (first one: reels/20261128_b3d). The 2D mise-en-scene engine is the fallback only
+when Blender fails twice.
+- Per reel: `reels/<id>/scene3d.json` {id, voice (Ava), sku (fictional), vo[5], min_dur[5], caps[4], cta[4] (exact set),
+  offer (the CTA set's offer phrase)}. Same truth gate (verbatim eCFR quotes + one adversarial verifier that also judges
+  the VISUALS: nothing may imply a release, approval or result, e.g. no "green light = released").
+- `cd engine/blender && python3 reel3d.py prep ../../reels/<id>/scene3d.json` (voice + timing, total 18-24 s)
+- `python3 scene3d.py ../build/b3d_<id>/timing.json ../build/b3d_<id>/stills --still <t...>` → LOOK at every still
+- full render in the background (~7 s/frame, ~1 h for 22 s): `nohup python3 scene3d.py ../build/b3d_<id>/timing.json
+  ../build/b3d_<id>/frames &` (resumable: frames already on disk are skipped; delete 0-byte placeholders first)
+- `python3 reel3d.py finish ../../reels/<id>/scene3d.json` → engine/build/b3d_<id>.mp4, then prepare as usual.
+- Start the daily run early enough that the ~1 h render ends before the slot. scene3d.py is the current set (dock,
+  container, crate, certificate, stamp); build a new set per story world (warehouse, store shelf, lab bench, home) by
+  adding a scene function, keep one story world per reel and never the same set twice in a row.
+- Reach (Mert 2026-11-28: "every video should get more views, clients must come"): use the ScrapeCreators research
+  (outlier-post-finder / trend-discovery) weekly; open on a concrete product + visible consequence in the first second
+  (research/social_20261128/REPORT.md: test-fixture / port-inspection footage got the most comments in the niche);
+  ride verified current topics (eFiling, water beads) only after eCFR verification.
