@@ -1,0 +1,52 @@
+{
+ "frame": {
+  "type": "cta",
+  "tag": "Gap list",
+  "headline": "Blocked right now?",
+  "line1": "Forward the notice.",
+  "line2": "Get your gap list in 24 hours."
+ },
+ "from_reel": "reels/20261129_cost",
+ "sources": [
+  {
+   "id": "S1",
+   "claim": "Each finished product certificate must contain seven listed items",
+   "section": "16 CFR 1110.11(a)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "(a) Content requirements. Each finished product certificate must:",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S2",
+   "claim": "Date (month/year minimum) and place of manufacture incl. manufacturer name and contact details",
+   "section": "16 CFR 1110.11(a)(5)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "(5) Provide the date (month and year, at a minimum) and place (including a manufacturer name, street address, city, state or province, country or administrative region, email address, and telephone number) where the finished product(s) were manufactured, produced, or assembled.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S3",
+   "claim": "Each applicable rule identified separately",
+   "section": "16 CFR 1110.11(a)(2)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "Finished product certificates must identify separately all applicable rules, bans, standards, or regulations.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S4",
+   "claim": "Certifier's attestation; for eFiled certificates it is in the Product Registry",
+   "section": "16 CFR 1110.11(a)(7)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "(7) Provide the finished product certifier's attestation. For eFiled certificates required in § 1110.13(a)(1), attestations are included in the Product Registry",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S5",
+   "claim": "For imports the importer is the finished product certifier",
+   "section": "16 CFR 1110.7(a)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.7",
+   "quote": "the importer, as defined in this part, is the finished product certifier that must issue a finished product certificate",
+   "as_of": "2026-11-18"
+  }
+ ]
+}
