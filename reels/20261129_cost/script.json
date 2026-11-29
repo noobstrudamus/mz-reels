@@ -1,0 +1,84 @@
+{
+ "id": "20261129_cost",
+ "format": "blender3d",
+ "vo": [
+  "On hold? Three of seven required lines.",
+  "One: when and where it was made, at least month and year, plus the maker's name and address.",
+  "Two: each rule it's certified to, listed separately.",
+  "Three: the importer's attestation. Every day on hold can cost you. Save this.",
+  "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
+ ],
+ "caps": [
+  [
+   "3 of 7 required lines",
+   "Before your next container ships.",
+   "16 CFR 1110.11(a)"
+  ],
+  [
+   "1. When + where it was made",
+   "Month and year, plus maker's name, address, email, phone.",
+   "16 CFR 1110.11(a)(5)"
+  ],
+  [
+   "2. Each rule, listed",
+   "Every applicable rule, identified separately.",
+   "16 CFR 1110.11(a)(2)"
+  ],
+  [
+   "3. The attestation",
+   "Required. eFiled certs: it sits in the Product Registry.",
+   "16 CFR 1110.11(a)(7); 1110.13(a)(1)"
+  ]
+ ],
+ "cta": [
+  "Blocked right now?",
+  "Forward the notice.",
+  "Get your gap list in 24 hours.",
+  "mzconsulting.agency"
+ ],
+ "caption": "Container on hold? Before you send anything, check the certificate itself.\n16 CFR 1110.11(a) lists seven things every finished product certificate must have. Three to check first:\n1. When and where it was made: month and year at minimum, plus the maker's name and contact details.\n2. Each applicable rule, identified separately.\n3. The importer's (certifier's) attestation. For eFiled import certificates it sits in the Product Registry.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#importing #productcompliance #cpsc #amazonseller",
+ "pinned_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
+ "tracking_link": "https://mzconsulting.agency/?src=ig_20261129_cost#contact",
+ "sources": [
+  {
+   "id": "S1",
+   "claim": "Each finished product certificate must contain seven listed items",
+   "section": "16 CFR 1110.11(a)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "(a) Content requirements. Each finished product certificate must:",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S2",
+   "claim": "Date (month/year minimum) and place of manufacture incl. manufacturer name and contact details",
+   "section": "16 CFR 1110.11(a)(5)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "(5) Provide the date (month and year, at a minimum) and place (including a manufacturer name, street address, city, state or province, country or administrative region, email address, and telephone number) where the finished product(s) were manufactured, produced, or assembled.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S3",
+   "claim": "Each applicable rule identified separately",
+   "section": "16 CFR 1110.11(a)(2)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "Finished product certificates must identify separately all applicable rules, bans, standards, or regulations.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S4",
+   "claim": "Certifier's attestation; for eFiled certificates it is in the Product Registry",
+   "section": "16 CFR 1110.11(a)(7)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.11",
+   "quote": "(7) Provide the finished product certifier's attestation. For eFiled certificates required in § 1110.13(a)(1), attestations are included in the Product Registry",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S5",
+   "claim": "For imports the importer is the finished product certifier",
+   "section": "16 CFR 1110.7(a)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.7",
+   "quote": "the importer, as defined in this part, is the finished product certifier that must issue a finished product certificate",
+   "as_of": "2026-11-18"
+  }
+ ]
+}

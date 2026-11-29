@@ -1,0 +1,16 @@
+{
+ "id": "20261129_cost",
+ "date": "2026-11-29",
+ "pillar": "cost",
+ "cta": "gaplist",
+ "format": "blender3d",
+ "world": "blender_dock_checklist",
+ "arms": {
+  "hook": "listicle",
+  "opener": "slam",
+  "length": "long",
+  "voice": "ava",
+  "cta_mode": "playbook",
+  "slot": "1247"
+ }
+}
