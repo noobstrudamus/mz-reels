@@ -3837,7 +3837,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-11-29T11:53:56Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261129_story_02",
   "date": "2026-11-29",
   "pillar": "story_02",
@@ -3846,7 +3846,9 @@
    "slot": "1247"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "18128245114900845",
+  "published_at": "2026-11-29T17:53:36Z"
  },
  {
   "id": "20261129_story_03",
@@ -3917,7 +3919,7 @@
   "caption": "Container on hold? Before you send anything, check the certificate itself.\n16 CFR 1110.11(a) lists seven things every finished product certificate must have. Three to check first:\n1. When and where it was made: month and year at minimum, plus the maker's name and contact details.\n2. Each applicable rule, identified separately.\n3. The importer's (certifier's) attestation. For eFiled import certificates it sits in the Product Registry.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#importing #productcompliance #cpsc #amazonseller",
   "first_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
   "created_at": "2026-11-29T12:24:28Z",
-  "status": "pending",
+  "status": "published",
   "reel": "reels/20261129_cost",
   "date": "2026-11-29",
   "pillar": "cost",
@@ -3931,6 +3933,9 @@
    "slot": "1247"
   },
   "src": "ig_20261129_cost",
-  "family": null
+  "family": null,
+  "media_id": "18650450992031148",
+  "published_at": "2026-11-29T17:53:36Z",
+  "first_comment_id": "18083980523753288"
  }
 ]
