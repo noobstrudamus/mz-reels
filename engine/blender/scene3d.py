@@ -49,6 +49,7 @@ M = dict(
     ink=mat("ink", (0.08, 0.09, 0.12), 0.6),
     red=mat("red_text", (0.75, 0.05, 0.05), 0.5, emit=(0.9, 0.05, 0.05), estr=0.4),
     green=mat("green_text", (0.05, 0.45, 0.15), 0.5, emit=(0.05, 0.6, 0.2), estr=0.4),
+    dgreen=mat("dark_green_text", (0.01, 0.18, 0.06), 0.5),
     white=mat("white_text", (0.95, 0.95, 0.95), 0.6),
 )
 beacon = mat("beacon", (0.2, 0.02, 0.02), 0.3, emit=(1.0, 0.08, 0.05), estr=0.0)
@@ -72,6 +73,7 @@ def vis(o, on_frames):
         o.hide_render = not v; o.hide_viewport = not v
         o.keyframe_insert("hide_render", frame=f); o.keyframe_insert("hide_viewport", frame=f)
 
+MODE = T.get("mode", "issuer")  # "issuer" (2026-11-28 story) or "checklist" (lines appear one per scene)
 # ---------- environment (environment-artist + set-dressing) ----------
 box("dock", (0, 10, -0.05), (60, 60, 0.1), M["concrete"])
 for x in (-4.2, 4.2):
@@ -89,7 +91,8 @@ rib.parent = hero; rib.matrix_parent_inverse = hero.matrix_world.inverted()
 lab = text(T.get("sku", "BAG-24-KID"), (0, 6 - 1.27, 1.9), 0.42, M["white"])
 lab.parent = hero; lab.matrix_parent_inverse = hero.matrix_world.inverted()
 # container drops in during scene 1
-for f, z in ((F(0), 9.5), (F(t[0] + 1.0), 1.295), (F(t[0] + 1.15), 1.42), (F(t[0] + 1.3), 1.295)):
+land = 0.55 if MODE == "checklist" else 1.0   # "slam" opener: lands within the first second
+for f, z in ((F(0), 9.5), (F(t[0] + land), 1.295), (F(t[0] + land + 0.15), 1.42), (F(t[0] + land + 0.3), 1.295)):
     hero.location.z = z; hero.keyframe_insert("location", index=2, frame=f)
 
 # beacon on a pole: red blinking until the certificate is fixed, then steady amber (no release implied)
@@ -97,7 +100,7 @@ pole = box("pole", (3.9, 4.3, 1.4), (0.08, 0.08, 2.8), M["steel"])
 bpy.ops.mesh.primitive_uv_sphere_add(radius=0.2, location=(3.9, 4.3, 2.95)); lamp = bpy.context.object
 bpy.ops.object.shade_smooth(); lamp.data.materials.append(beacon)
 bsdf = beacon.node_tree.nodes["Principled BSDF"]
-fix = t[3]  # scene 4: "So I issue my own"
+fix = t[3] if MODE == "issuer" else t[-1] + 5  # checklist: stays red (still on hold), nothing implies a release
 f = F(0.2); on = True
 while f < F(fix):
     bsdf.inputs["Emission Strength"].default_value = 30.0 if on else 1.0
@@ -123,26 +126,33 @@ def on_doc(body, y_local, size, m, align="CENTER", x_local=0.0):
     return o
 on_doc("CERTIFICATE", 0.33, 0.07, M["ink"])
 on_doc("Product: " + T.get("sku", "BAG-24-KID"), 0.20, 0.035, M["ink"], "LEFT", -0.26)
-on_doc("Each rule listed", 0.13, 0.035, M["ink"], "LEFT", -0.26)
-on_doc("Issued by:", 0.02, 0.045, M["ink"], "LEFT", -0.26)
-fac = on_doc("FACTORY", -0.07, 0.06, M["red"], "LEFT", -0.26)
-imp = on_doc("IMPORTER", -0.07, 0.06, M["green"], "LEFT", -0.26)
-tst = on_doc("Tested: date, place, lab", -0.19, 0.035, M["ink"], "LEFT", -0.26)
-swap = F(t[2] + 1.6)
-vis(fac, [(1, True), (swap, False)]); vis(imp, [(1, False), (swap, True)])
-vis(tst, [(1, False), (F(t[3] + 0.4), True)])
+if MODE == "issuer":
+    on_doc("Each rule listed", 0.13, 0.035, M["ink"], "LEFT", -0.26)
+    on_doc("Issued by:", 0.02, 0.045, M["ink"], "LEFT", -0.26)
+    fac = on_doc("FACTORY", -0.07, 0.06, M["red"], "LEFT", -0.26)
+    imp = on_doc("IMPORTER", -0.07, 0.06, M["green"], "LEFT", -0.26)
+    tst = on_doc("Tested: date, place, lab", -0.19, 0.035, M["ink"], "LEFT", -0.26)
+    swap = F(t[2] + 1.6)
+    vis(fac, [(1, True), (swap, False)]); vis(imp, [(1, False), (swap, True)])
+    vis(tst, [(1, False), (F(t[3] + 0.4), True)])
 
-# stamp presses the doc in scene 4, leaving an "ON FILE" mark
-bpy.ops.mesh.primitive_cylinder_add(radius=0.11, depth=0.08, location=(0.16, 1.0, 12.0)); st = bpy.context.object
-st.data.materials.append(M["steel"])
-bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.22, location=(0, 0, 0.15)); h = bpy.context.object
-h.data.materials.append(M["wood"]); h.parent = st
-mark = on_doc("ON FILE", -0.32, 0.05, M["green"], "CENTER", 0.16)
-press = t[3] + 1.2
-for fr, z in ((1, 12.0), (F(t[3]) - 1, 12.0), (F(t[3]), 2.4), (F(press), 1.13), (F(press + 0.25), 1.13), (F(press + 0.8), 12.0)):
-    st.location.z = z; st.keyframe_insert("location", index=2, frame=fr)
-vis(mark, [(1, False), (F(press + 0.1), True)])
+    # stamp presses the doc in scene 4, leaving an "ON FILE" mark
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.11, depth=0.08, location=(0.16, 1.0, 12.0)); st = bpy.context.object
+    st.data.materials.append(M["steel"])
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.22, location=(0, 0, 0.15)); h = bpy.context.object
+    h.data.materials.append(M["wood"]); h.parent = st
+    mark = on_doc("ON FILE", -0.32, 0.05, M["green"], "CENTER", 0.16)
+    press = t[3] + 1.2
+    for fr, z in ((1, 12.0), (F(t[3]) - 1, 12.0), (F(t[3]), 2.4), (F(press), 1.13), (F(press + 0.25), 1.13), (F(press + 0.8), 12.0)):
+        st.location.z = z; st.keyframe_insert("location", index=2, frame=fr)
+    vis(mark, [(1, False), (F(press + 0.1), True)])
 
+
+else:
+    # checklist: each listed line pops in when its scene starts (doc_lines: [[text, scene_index], ...])
+    for k, (body, sc_i) in enumerate(T.get("doc_lines", [])):
+        o = on_doc(body, 0.10 - k * 0.11, 0.042, M["dgreen"], "LEFT", -0.26)
+        vis(o, [(1, False), (F(t[sc_i] + 0.35), True)])
 # ---------- lighting (lighting skill: low warm key + cool sky fill + practicals) ----------
 bpy.ops.object.light_add(type="SUN", rotation=(math.radians(74), 0, math.radians(-35)))
 sun = bpy.context.object; sun.data.energy = 2.2; sun.data.color = (1.0, 0.62, 0.36); sun.data.angle = math.radians(2)

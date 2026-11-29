@@ -30,7 +30,8 @@ def prep(p):
     total = round(t + 0.15, 2)
     times = [0.0] + starts[1:] + [total]
     (out / "timing.json").write_text(json.dumps({"times": times, "starts": starts, "durs": durs, "fps": FPS,
-                                                 "w": 720, "h": 1280, "samples": 6, "sku": s.get("sku", "")}))
+                                                 "w": 720, "h": 1280, "samples": 6, "sku": s.get("sku", ""),
+                                                 "mode": s.get("mode", "issuer"), "doc_lines": s.get("doc_lines", [])}))
     print(f"lines {[round(d,2) for d in durs]} starts {starts} total {total}s frames {int(total*FPS)}")
 
 OVL = """<!doctype html><html><head><meta charset=utf-8><style>
@@ -50,6 +51,7 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .c1{position:absolute;left:64px;top:690px;font:800 56px A;color:#ffcf3f}.c2{position:absolute;left:64px;top:770px;font:500 46px/1.25 P;color:#fff;width:900px}
 .url{position:absolute;left:64px;top:930px;background:#ffcf3f;border-radius:40px;padding:18px 34px;font:800 44px A;color:#14161c}
 .tag{position:absolute;left:64px;top:1110px;width:520px;background:#f5ecd6;border-radius:18px;padding:26px 30px;font:500 32px/1.3 P;color:#1d2230;border-bottom:8px solid #ffcf3f}
+.stamp{position:absolute;left:90px;top:520px;transform:rotate(-8deg);border:12px solid #e11d48;color:#e11d48;font:800 120px A;padding:6px 34px;border-radius:18px;background:rgba(255,255,255,.08);letter-spacing:4px}
 .tag b{display:block;font:800 22px A;letter-spacing:4px;margin-bottom:8px}
 </style></head><body>BODY</body></html>"""
 
@@ -60,11 +62,12 @@ def overlays(s, out):
     foot = '<div class=foot>Illustrative example. Not legal advice.</div>'
     band = f'<div class=band>{s["offer"]}<span>{s["cta"][3]}</span></div>'
     pages = []
-    for h, sub, cite in s["caps"]:
+    for idx, (h, sub, cite) in enumerate(s["caps"]):
         lines = 1 if len(h) <= 18 else 2
         subtop = 170 + lines * 88 + 30; citetop = subtop + (2 if len(sub) > 38 else 1) * 54 + 20
         body = f'<div class=grad></div>{logo}<div class=h>{h}</div><div class=s>{sub}</div>' + \
-               (f'<div class=c>{cite}</div>' if cite else '') + band + foot
+               (f'<div class=c>{cite}</div>' if cite else '') + \
+               (f'<div class=stamp>{s["stamp"]}</div>' if idx == 0 and s.get("stamp") else '') + band + foot
         pages.append(OVL.replace("SUBTOP", str(subtop)).replace("CITETOP", str(citetop)).replace("BODY", body))
     c = s["cta"]
     pages.append(OVL.replace("BODY", f'<div class=card></div>{logo}<div class=ch>{c[0]}</div><div class=c1>{c[1]}</div>'

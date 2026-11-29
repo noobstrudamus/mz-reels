@@ -1,0 +1,25 @@
+{
+ "id": "20261129_cost",
+ "format": "blender3d",
+ "mode": "checklist",
+ "voice": "en-US-AvaNeural",
+ "sku": "CHR-24-OAK",
+ "stamp": "ON HOLD",
+ "vo": [
+  "On hold? Check these 3 lines first.",
+  "One: when and where it was made, at least month and year, plus the factory's address.",
+  "Two: each rule it's certified to, listed separately.",
+  "Three: the certifier's attestation. Every day on hold costs you. Save this.",
+  "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
+ ],
+ "min_dur": [3.2, 5.6, 3.6, 5.2, 4.8],
+ "caps": [
+  ["Check these 3 lines.", "Before your next container ships.", ""],
+  ["1. When + where it was made", "Month and year, plus the manufacturer's name and address.", "16 CFR 1110.11(a)(5)"],
+  ["2. Each rule, listed", "Every applicable rule, identified separately.", "16 CFR 1110.11(a)(2)"],
+  ["3. The attestation", "The certifier's attestation. Save this.", "16 CFR 1110.11(a)(7)"]
+ ],
+ "doc_lines": [["1. Made: month/year, factory", 1], ["2. Each rule listed", 2], ["3. Attestation", 3]],
+ "cta": ["Blocked right now?", "Forward the notice.", "Get your gap list in 24 hours.", "mzconsulting.agency"],
+ "offer": "Get your gap list in 24 hours"
+}
