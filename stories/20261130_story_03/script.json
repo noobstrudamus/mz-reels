@@ -1,0 +1,52 @@
+{
+ "frame": {
+  "type": "rule",
+  "tag": "The rule",
+  "quote": "furnish the required finished product certificate to each distributor or retailer",
+  "cite": "16 CFR 1110.13(b)",
+  "line": "A copy for every distributor or retailer."
+ },
+ "from_reel": "reels/20261130_blocked",
+ "sources": [
+  {
+   "id": "S1",
+   "claim": "Certificates available for inspection within 24 hours on request by CPSC or CBP",
+   "section": "16 CFR 1110.13(c)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.13",
+   "quote": "(c) Availability. Finished product certifiers must make finished product certificates available for inspection immediately, meaning within 24 hours, upon request by CPSC or CBP.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S2",
+   "claim": "Certifier furnishes the certificate to each distributor or retailer",
+   "section": "16 CFR 1110.13(b)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.13",
+   "quote": "(b) Furnishing certificates. A finished product certifier must furnish the required finished product certificate to each distributor or retailer of the finished product.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S3",
+   "claim": "Certificates and supporting records kept at least five years from creation",
+   "section": "16 CFR 1110.17",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.17",
+   "quote": "Finished product certifiers are required to maintain finished product certificates and the following records supporting such certificates for at least five years from the certificate creation date:",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S4",
+   "claim": "Only products subject to a CPSC rule need a certificate",
+   "section": "16 CFR 1110.5",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.5",
+   "quote": "Finished products subject to a consumer product safety rule under the CPSA, or similar rule, ban, standard, or regulation under any other law enforced by the Commission, which are imported for consumption or warehousing, or are distributed in commerce, must be accompanied by a finished product certificate.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S5",
+   "claim": "For imports the importer is the certifier",
+   "section": "16 CFR 1110.7(a)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1110/section-1110.7",
+   "quote": "the importer, as defined in this part, is the finished product certifier that must issue a finished product certificate",
+   "as_of": "2026-11-18"
+  }
+ ]
+}
