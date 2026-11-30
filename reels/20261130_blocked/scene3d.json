@@ -1,0 +1,64 @@
+{
+ "id": "20261130_blocked",
+ "format": "blender3d",
+ "mode": "checklist",
+ "voice": "en-US-AvaNeural",
+ "sku": "MUG-24-BLK",
+ "vo": [
+  "Before your broker asks, check these three.",
+  "One: if CPSC or CBP asks, you have twenty-four hours to make it available.",
+  "Two: every distributor and retailer gets the certificate from you.",
+  "Three: keep certificates and test records at least five years. Save this.",
+  "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
+ ],
+ "min_dur": [
+  3.4,
+  5.0,
+  4.0,
+  4.8,
+  4.8
+ ],
+ "caps": [
+  [
+   "Before your broker asks",
+   "3 certificate rules to have ready.",
+   ""
+  ],
+  [
+   "1. 24 hours",
+   "Available within 24 hours when CPSC or CBP asks.",
+   "16 CFR 1110.13(c)"
+  ],
+  [
+   "2. Every retailer gets one",
+   "Furnish it to each distributor and retailer.",
+   "16 CFR 1110.13(b)"
+  ],
+  [
+   "3. Keep it 5+ years",
+   "Certificates plus supporting test records.",
+   "16 CFR 1110.17"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "1. Available in 24 h",
+   1
+  ],
+  [
+   "2. Copy to each retailer",
+   2
+  ],
+  [
+   "3. Kept 5+ years",
+   3
+  ]
+ ],
+ "cta": [
+  "Blocked right now?",
+  "Forward the notice.",
+  "Get your gap list in 24 hours.",
+  "mzconsulting.agency"
+ ],
+ "offer": "Get your gap list in 24 hours"
+}
