@@ -3975,7 +3975,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-11-30T11:55:33Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261130_story_02",
   "date": "2026-11-30",
   "pillar": "story_02",
@@ -3984,7 +3984,9 @@
    "slot": "1247"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "17872480968661286",
+  "published_at": "2026-11-30T17:53:07Z"
  },
  {
   "id": "20261130_story_03",
@@ -4081,7 +4083,7 @@
   "caption": "Does your imported product need a certificate? Three rules to have down before the broker files.\n1. If CPSC or CBP asks, the certificate has to be available for inspection within 24 hours (16 CFR 1110.13(c)).\n2. The certifier furnishes it to each distributor or retailer (1110.13(b)).\n3. Certificates and supporting test records are kept at least five years from creation (1110.17).\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#importing #productcompliance #cpsc #amazonseller",
   "first_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
   "created_at": "2026-11-30T13:08:00Z",
-  "status": "pending",
+  "status": "published",
   "reel": "reels/20261130_blocked",
   "date": "2026-11-30",
   "pillar": "blocked",
@@ -4095,6 +4097,9 @@
    "slot": "1247"
   },
   "src": "ig_20261130_blocked",
-  "family": null
+  "family": null,
+  "media_id": "18140717389642176",
+  "published_at": "2026-11-30T17:53:07Z",
+  "first_comment_id": "18040353875661362"
  }
 ]
