@@ -1,0 +1,16 @@
+{
+ "id": "20261130_blocked",
+ "date": "2026-11-30",
+ "pillar": "blocked",
+ "cta": "gaplist",
+ "format": "blender3d",
+ "world": "blender_dock_checklist",
+ "arms": {
+  "hook": "listicle",
+  "opener": "kicker",
+  "length": "long",
+  "voice": "ava",
+  "cta_mode": "playbook",
+  "slot": "1247"
+ }
+}
