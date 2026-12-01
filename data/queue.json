@@ -4207,5 +4207,30 @@
   },
   "src": null,
   "family": null
+ },
+ {
+  "id": "20261201_finder",
+  "kind": "reel",
+  "container_id": "17920701564541034",
+  "slot_local": "14:47",
+  "slot_utc": "2026-12-01T19:47:00Z",
+  "caption": "Selling a dresser in the US? This federal rule is one to check.\n16 CFR part 1261 calls a free-standing furniture item for storing clothing, typical of bedroom furniture, a clothing storage unit.\nUnits made after September 1, 2023 are covered, and a unit subject to ASTM F2057-23 has to comply with it (1261.2).\nThe stated goal: protecting children up to 72 months from tip-over death or injury (1261.1(a)).\nFree CPSC Finder, no account: link in bio\n#amazonseller #cpsc #productcompliance #privatelabel",
+  "first_comment": "Free CPSC Finder, no account: link in bio",
+  "created_at": "2026-12-01T13:26:35Z",
+  "status": "pending",
+  "reel": "reels/20261201_finder",
+  "date": "2026-12-01",
+  "pillar": "finder",
+  "cta": "finder",
+  "arms": {
+   "hook": "cost",
+   "opener": "kicker",
+   "length": "long",
+   "voice": "ava",
+   "cta_mode": "playbook",
+   "slot": "1447"
+  },
+  "src": "ig_20261201_finder",
+  "family": "furniture"
  }
 ]
