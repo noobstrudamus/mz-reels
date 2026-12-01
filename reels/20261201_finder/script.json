@@ -1,0 +1,87 @@
+{
+ "id": "20261201_finder",
+ "format": "blender3d",
+ "vo": [
+  "Selling a dresser? Check this rule first.",
+  "Free-standing, stores clothes, typical bedroom furniture? That's a clothing storage unit.",
+  "Made after September first, twenty twenty-three? Then part twelve sixty-one covers it.",
+  "That rule exists to protect kids up to seventy-two months from tip-overs.",
+  "Not sure which rules apply? Run the free CPSC finder. No account needed."
+ ],
+ "caps": [
+  [
+   "Selling a dresser?",
+   "Check the clothing storage unit rule.",
+   "16 CFR part 1261"
+  ],
+  [
+   "Clothing storage unit",
+   "Free-standing, for clothes, typical of bedroom furniture.",
+   "16 CFR 1261.1(b)"
+  ],
+  [
+   "Made after Sept 1, 2023",
+   "Units subject to ASTM F2057-23 must comply.",
+   "16 CFR 1261.1(b), 1261.2"
+  ],
+  [
+   "Why the rule exists",
+   "Tip-over protection for kids up to 72 months.",
+   "16 CFR 1261.1(a)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "Clothing storage unit",
+   1
+  ],
+  [
+   "Made after 9/1/2023",
+   2
+  ],
+  [
+   "ASTM F2057-23",
+   2
+  ],
+  [
+   "Kids up to 72 months",
+   3
+  ]
+ ],
+ "cta": [
+  "Not sure which rules apply?",
+  "Free CPSC finder.",
+  "See which rules apply. No account needed.",
+  "mzconsulting.agency"
+ ],
+ "caption": "Selling a dresser in the US? This federal rule is one to check.\n16 CFR part 1261 calls a free-standing furniture item for storing clothing, typical of bedroom furniture, a clothing storage unit.\nUnits made after September 1, 2023 are covered, and a unit subject to ASTM F2057-23 has to comply with it (1261.2).\nThe stated goal: protecting children up to 72 months from tip-over death or injury (1261.1(a)).\nFree CPSC Finder, no account: link in bio\n#amazonseller #cpsc #productcompliance #privatelabel",
+ "pinned_comment": "Free CPSC Finder, no account: link in bio",
+ "tracking_link": "https://mzconsulting.agency/cpsc-compliance-finder?family=furniture&src=ig_20261201_finder",
+ "visuals": "Bedroom set: plain white 4-drawer dresser with a small white side tag 'DRS-24-WHT' (fictional SKU). A sheet on top titled '16 CFR 1261' gets four dark-green lines one per scene. In scene 4 the drawers slide open; the dresser stays still. No PAUSED tag, nothing red/green status, no tip, no test, no result.",
+ "sources": [
+  {
+   "id": "S1",
+   "claim": "Definition of clothing storage unit; units manufactured after Sept 1, 2023 are subject",
+   "section": "16 CFR 1261.1(b)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1261/section-1261.1",
+   "quote": "(b) Application. Clothing storage unit means any free-standing furniture item manufactured in the United States or imported for use in the United States that is intended for the storage of clothing, typical of bedroom furniture. All clothing storage units that are manufactured after September 1, 2023, are subject to the requirements of this part.",
+   "as_of": "2026-11-27"
+  },
+  {
+   "id": "S2",
+   "claim": "Units subject to ASTM F2057-23 shall comply with it",
+   "section": "16 CFR 1261.2",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1261/section-1261.2",
+   "quote": "Each clothing storage unit that is subject to ASTM F2057-23, Standard Safety Specification for Clothing Storage Units, approved on February 1, 2023, shall comply with ASTM F2057-23.",
+   "as_of": "2026-11-27"
+  },
+  {
+   "id": "S3",
+   "claim": "Purpose: protect children up to 72 months from tip-over",
+   "section": "16 CFR 1261.1(a)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1261/section-1261.1",
+   "quote": "(a) Scope and purpose. This part, a consumer product safety standard, prescribes safety requirements for clothing storage units, as defined in paragraph (b) of this section. The requirements in this part are intended to protect children up to 72 months of age from tip-over-related death or injury.",
+   "as_of": "2026-11-27"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "id": "20261201_finder",
+ "date": "2026-12-01",
+ "pillar": "finder",
+ "cta": "finder",
+ "family": "furniture",
+ "format": "blender3d",
+ "world": "blender_home_bedroom",
+ "arms": {"hook": "cost", "opener": "kicker", "length": "long", "voice": "ava", "cta_mode": "playbook", "slot": "1447"}
+}

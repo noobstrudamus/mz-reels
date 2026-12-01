@@ -1,0 +1,36 @@
+{
+ "frame": {
+  "type": "rule",
+  "tag": "The rule",
+  "quote": "intended for the storage of clothing, typical of bedroom furniture",
+  "cite": "16 CFR 1261.1(b)",
+  "line": "That is a clothing storage unit."
+ },
+ "from_reel": "reels/20261201_finder",
+ "sources": [
+  {
+   "id": "S1",
+   "claim": "Definition of clothing storage unit; units manufactured after Sept 1, 2023 are subject",
+   "section": "16 CFR 1261.1(b)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1261/section-1261.1",
+   "quote": "(b) Application. Clothing storage unit means any free-standing furniture item manufactured in the United States or imported for use in the United States that is intended for the storage of clothing, typical of bedroom furniture. All clothing storage units that are manufactured after September 1, 2023, are subject to the requirements of this part.",
+   "as_of": "2026-11-27"
+  },
+  {
+   "id": "S2",
+   "claim": "Units subject to ASTM F2057-23 shall comply with it",
+   "section": "16 CFR 1261.2",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1261/section-1261.2",
+   "quote": "Each clothing storage unit that is subject to ASTM F2057-23, Standard Safety Specification for Clothing Storage Units, approved on February 1, 2023, shall comply with ASTM F2057-23.",
+   "as_of": "2026-11-27"
+  },
+  {
+   "id": "S3",
+   "claim": "Purpose: protect children up to 72 months from tip-over",
+   "section": "16 CFR 1261.1(a)",
+   "source_url": "https://www.ecfr.gov/current/title-16/part-1261/section-1261.1",
+   "quote": "(a) Scope and purpose. This part, a consumer product safety standard, prescribes safety requirements for clothing storage units, as defined in paragraph (b) of this section. The requirements in this part are intended to protect children up to 72 months of age from tip-over-related death or injury.",
+   "as_of": "2026-11-27"
+  }
+ ]
+}

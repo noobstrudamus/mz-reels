@@ -1,0 +1,71 @@
+{
+ "id": "20261201_finder",
+ "format": "blender3d",
+ "set": "home",
+ "mode": "checklist",
+ "voice": "en-US-AvaNeural",
+ "sku": "DRS-24-WHT",
+ "doc_title": "16 CFR 1261",
+ "vo": [
+  "Selling a dresser? Check this rule first.",
+  "Free-standing, stores clothes, typical bedroom furniture? That's a clothing storage unit.",
+  "Made after September first, twenty twenty-three? Then part twelve sixty-one covers it.",
+  "That rule exists to protect kids up to seventy-two months from tip-overs.",
+  "Not sure which rules apply? Run the free CPSC finder. No account needed."
+ ],
+ "min_dur": [
+  3.4,
+  4.6,
+  4.6,
+  4.4,
+  4.8
+ ],
+ "kicker": "Selling a dresser?",
+ "caps": [
+  [
+   "Selling a dresser?",
+   "Check the clothing storage unit rule.",
+   "16 CFR part 1261"
+  ],
+  [
+   "Clothing storage unit",
+   "Free-standing, for clothes, typical of bedroom furniture.",
+   "16 CFR 1261.1(b)"
+  ],
+  [
+   "Made after Sept 1, 2023",
+   "Units subject to ASTM F2057-23 must comply.",
+   "16 CFR 1261.1(b), 1261.2"
+  ],
+  [
+   "Why the rule exists",
+   "Tip-over protection for kids up to 72 months.",
+   "16 CFR 1261.1(a)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "Clothing storage unit",
+   1
+  ],
+  [
+   "Made after 9/1/2023",
+   2
+  ],
+  [
+   "ASTM F2057-23",
+   2
+  ],
+  [
+   "Kids up to 72 months",
+   3
+  ]
+ ],
+ "cta": [
+  "Not sure which rules apply?",
+  "Free CPSC finder.",
+  "See which rules apply. No account needed.",
+  "mzconsulting.agency"
+ ],
+ "offer": "Free CPSC finder"
+}
