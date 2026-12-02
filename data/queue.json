@@ -4277,7 +4277,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-12-02T11:52:38Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261202_story_02",
   "date": "2026-12-02",
   "pillar": "story_02",
@@ -4286,7 +4286,9 @@
    "slot": "1247"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "18094633811694863",
+  "published_at": "2026-12-02T19:53:47Z"
  },
  {
   "id": "20261202_story_03",
@@ -4297,7 +4299,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-12-02T11:53:07Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261202_story_03",
   "date": "2026-12-02",
   "pillar": "story_03",
@@ -4306,7 +4308,9 @@
    "slot": "1447"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "18137120257682845",
+  "published_at": "2026-12-02T19:53:47Z"
  },
  {
   "id": "20261202_story_04",
@@ -4357,7 +4361,7 @@
   "caption": "Importing strollers? There's a registration rule to check before they ship.\nUnder 16 CFR part 1130, each durable infant or toddler product must come with a postage-paid registration form.\nIt must also be permanently marked with the manufacturer's name, U.S. address and phone, model name and number, and the month and year it was made (a code is allowed).\nFor an imported product, the \"manufacturer\" here means the importer. Travel systems sold with an NHTSA-registered car seat are excluded.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#productcompliance #importing #cpsc #amazonseller",
   "first_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
   "created_at": "2026-12-02T12:21:57Z",
-  "status": "pending",
+  "status": "published",
   "reel": "reels/20261202_gap",
   "date": "2026-12-02",
   "pillar": "gap",
@@ -4371,6 +4375,9 @@
    "slot": "1247"
   },
   "src": "ig_20261202_gap",
-  "family": null
+  "family": null,
+  "media_id": "18115448446896108",
+  "published_at": "2026-12-02T19:53:47Z",
+  "first_comment_id": "18063292649802323"
  }
 ]
