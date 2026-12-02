@@ -31,7 +31,7 @@ def prep(p):
     times = [0.0] + starts[1:] + [total]
     (out / "timing.json").write_text(json.dumps({"times": times, "starts": starts, "durs": durs, "fps": FPS,
                                                  "w": 720, "h": 1280, "samples": 6, "sku": s.get("sku", ""),
-                                                 "mode": s.get("mode", "issuer"), "doc_lines": s.get("doc_lines", []), "doc_title": s.get("doc_title", ""), "set": s.get("set", "dock")}))
+                                                 "mode": s.get("mode", "issuer"), "doc_lines": s.get("doc_lines", []), "doc_title": s.get("doc_title", ""), "set": s.get("set", "dock"), "beacon": s.get("beacon", "")}))
     print(f"lines {[round(d,2) for d in durs]} starts {starts} total {total}s frames {int(total*FPS)}")
 
 OVL = """<!doctype html><html><head><meta charset=utf-8><style>

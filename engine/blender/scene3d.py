@@ -101,6 +101,8 @@ bpy.ops.mesh.primitive_uv_sphere_add(radius=0.2, location=(3.9, 4.3, 2.95)); lam
 bpy.ops.object.shade_smooth(); lamp.data.materials.append(beacon)
 bsdf = beacon.node_tree.nodes["Principled BSDF"]
 fix = t[3] if MODE == "issuer" else t[-1] + 5  # checklist: stays red (still on hold), nothing implies a release
+if T.get("beacon") == "amber":
+    fix = 0.2  # steady amber caution light from the start: no hold, no release implied
 f = F(0.2); on = True
 while f < F(fix):
     bsdf.inputs["Emission Strength"].default_value = 30.0 if on else 1.0
@@ -124,7 +126,7 @@ def on_doc(body, y_local, size, m, align="CENTER", x_local=0.0):
     o.scale = (1 / 0.62, 1 / 0.88, 1 / 0.006)  # undo the doc's scale
     o.location = (x_local / 0.62, y_local / 0.88, 0.6)
     return o
-on_doc("CERTIFICATE", 0.33, 0.07, M["ink"])
+on_doc(T.get("doc_title") or "CERTIFICATE", 0.33, 0.07, M["ink"])
 on_doc("Product: " + T.get("sku", "BAG-24-KID"), 0.20, 0.035, M["ink"], "LEFT", -0.26)
 if MODE == "issuer":
     on_doc("Each rule listed", 0.13, 0.035, M["ink"], "LEFT", -0.26)

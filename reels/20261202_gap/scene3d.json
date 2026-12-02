@@ -1,0 +1,28 @@
+{
+ "id": "20261202_gap",
+ "format": "blender3d",
+ "set": "dock",
+ "mode": "checklist",
+ "beacon": "amber",
+ "voice": "en-US-AvaNeural",
+ "sku": "STR-24-GRY",
+ "doc_title": "16 CFR 1130",
+ "kicker": "Before you import",
+ "vo": [
+  "Before you import strollers, check these three.",
+  "One: a postage-paid registration form that comes with every stroller.",
+  "Two: a permanent mark with your name, U.S. address, phone, and model.",
+  "Three: the date it was made, at least month and year. Code is fine.",
+  "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
+ ],
+ "min_dur": [3.4, 4.8, 5.0, 4.8, 4.8],
+ "caps": [
+  ["Before you import strollers", "3 things a durable infant product needs.", "16 CFR 1130.3"],
+  ["1. Registration form", "Postage-paid, provided with each product.", "16 CFR 1130.3(a)(1)"],
+  ["2. Permanent mark", "Name, U.S. address, phone, model name/number.", "16 CFR 1130.4(a), 1130.2(b)"],
+  ["3. Date of manufacture", "At least month and year. Code is allowed.", "16 CFR 1130.4(a)(3)"]
+ ],
+ "doc_lines": [["Registration form", 1], ["Name, U.S. address, phone", 2], ["Model name/number", 2], ["Made: month + year", 3]],
+ "cta": ["Blocked right now?", "Forward the notice.", "Get your gap list in 24 hours.", "mzconsulting.agency"],
+ "offer": "Get your gap list in 24 hours"
+}
