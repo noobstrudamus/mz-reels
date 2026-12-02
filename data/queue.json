@@ -4321,7 +4321,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-12-02T11:53:33Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261202_story_04",
   "date": "2026-12-02",
   "pillar": "story_04",
@@ -4330,7 +4330,9 @@
    "slot": "1547"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "18130339087868137",
+  "published_at": "2026-12-02T20:53:18Z"
  },
  {
   "id": "20261202_story_05",
