@@ -4,7 +4,7 @@
  "topic": "16 CFR 1130 durable infant/toddler product registration: registration form + permanent marking + date of manufacture",
  "vo": [
   "Before you import strollers, check these three.",
-  "One: a postage-paid registration form that comes with every stroller.",
+  "One: a postage-paid registration form with each stroller.",
   "Two: a permanent mark with your name, U.S. address, phone, and model.",
   "Three: the date it was made, at least month and year. Code is fine.",
   "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
@@ -12,18 +12,18 @@
  "caps": [
   [
    "Before you import strollers",
-   "3 things a durable infant product needs.",
+   "3 registration-rule checks, not the full list.",
    "16 CFR 1130.3"
   ],
   [
    "1. Registration form",
-   "Postage-paid, provided with each product.",
+   "Must come with each product, postage-paid.",
    "16 CFR 1130.3(a)(1)"
   ],
   [
    "2. Permanent mark",
-   "Name, U.S. address, phone, model name/number.",
-   "16 CFR 1130.4(a), 1130.2(b)"
+   "Name, U.S. address, phone, model name and number.",
+   "16 CFR 1130.4(a), (a)(1); 1130.2(b)"
   ],
   [
    "3. Date of manufacture",
@@ -41,7 +41,7 @@
    2
   ],
   [
-   "Model name/number",
+   "Model name + number",
    2
   ],
   [
@@ -57,7 +57,7 @@
  ],
  "kicker": "Before you import",
  "visuals": "Dock set: shipping container (tag STR-24-GRY) lands, steady amber caution light (no blinking red, no hold or release implied), crate with a sheet titled '16 CFR 1130' whose lines appear one per scene; end card with the GAP LIST set. Footnote: Illustrative example. Not legal advice.",
- "caption": "Importing strollers, cribs or high chairs? There's a registration rule to check before they ship.\nUnder 16 CFR part 1130, each durable infant or toddler product comes with a postage-paid registration form.\nIt's also permanently marked with the maker's name, U.S. address and phone, model, and the month and year it was made (a code is allowed).\nFor an imported product, the \"manufacturer\" here means the importer.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#productcompliance #importing #cpsc #amazonseller",
+ "caption": "Importing strollers? There's a registration rule to check before they ship.\nUnder 16 CFR part 1130, each durable infant or toddler product must come with a postage-paid registration form.\nIt must also be permanently marked with the manufacturer's name, U.S. address and phone, model name and number, and the month and year it was made (a code is allowed).\nFor an imported product, the \"manufacturer\" here means the importer. Travel systems sold with an NHTSA-registered car seat are excluded.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#productcompliance #importing #cpsc #amazonseller",
  "pinned_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
  "tracking_link": "https://mzconsulting.agency/?src=ig_20261202_gap#contact",
  "sources": [
@@ -66,42 +66,57 @@
    "cite": "16 CFR 1130.3(a)(1)",
    "url": "https://www.ecfr.gov/current/title-16/part-1130/section-1130.3",
    "quote": "Provide consumers with a postage-paid consumer registration form that meets the requirements of this part 1130 with each such product;",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-27",
+   "section": "16 CFR 1130.3(a)(1)"
   },
   {
    "id": "S2",
    "cite": "16 CFR 1130.4(a)",
    "url": "https://www.ecfr.gov/current/title-16/part-1130/section-1130.4",
    "quote": "Each durable infant or toddler product shall be permanently marked with the manufacturer name, and contact information (U.S. address and telephone number, toll free if available) model name and number, and date of manufacture.",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-27",
+   "section": "16 CFR 1130.4(a)"
   },
   {
    "id": "S3",
    "cite": "16 CFR 1130.4(a)(3)",
    "url": "https://www.ecfr.gov/current/title-16/part-1130/section-1130.4",
    "quote": "The date referred to in paragraph (a) of this section shall include the month and year of manufacture and can be stated in code.",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-27",
+   "section": "16 CFR 1130.4(a)(3)"
   },
   {
    "id": "S4",
    "cite": "16 CFR 1130.2(b)",
    "url": "https://www.ecfr.gov/current/title-16/part-1130/section-1130.2",
    "quote": "in the case of an imported product, means the importer of the product.",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-27",
+   "section": "16 CFR 1130.2(b)"
   },
   {
    "id": "S5",
    "cite": "16 CFR 1130.2(a)(9)",
    "url": "https://www.ecfr.gov/current/title-16/part-1130/section-1130.2",
    "quote": "(9) Strollers.",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-27",
+   "section": "16 CFR 1130.2(a)(9)"
   },
   {
    "id": "S6",
    "cite": "16 CFR 1130.4(a)(1)",
    "url": "https://www.ecfr.gov/current/title-16/part-1130/section-1130.4",
    "quote": "If the manufacturer regularly uses only a model name or a model number, but not both, to identify the product, he/she may provide only the model name or number",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-27",
+   "section": "16 CFR 1130.4(a)(1)"
+  },
+  {
+   "id": "S9",
+   "cite": "16 CFR 1130.1(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1130/section-1130.1",
+   "quote": "or to products that comprise a travel system, and are sold with a child restraint system that is covered by the NHTSA registration program at 49 CFR 571.213",
+   "as_of": "2026-11-27",
+   "section": "16 CFR 1130.1(b)"
   }
- ]
+ ],
+ "verifier": "Round 1 FAIL (cribs/high chairs unsourced, 'every stroller' overclaim vs travel-system exclusion, model name/number, 'needs' implied full list, caption stated duties as facts) -> all fixes applied verbatim as required. Round 2 PASS (caption line 4+5 joined per verifier format note)."
 }
