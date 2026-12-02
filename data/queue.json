@@ -4343,7 +4343,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-12-02T11:54:00Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261202_story_05",
   "date": "2026-12-02",
   "pillar": "story_05",
@@ -4352,7 +4352,9 @@
    "slot": "1647"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "18116208542334910",
+  "published_at": "2026-12-02T21:52:57Z"
  },
  {
   "id": "20261202_gap",
