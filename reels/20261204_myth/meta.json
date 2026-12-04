@@ -1,0 +1,17 @@
+{
+ "id": "20261204_myth",
+ "date": "2026-12-04",
+ "pillar": "myth",
+ "cta": "gaplist",
+ "family": null,
+ "format": "blender3d",
+ "world": "blender_home_bedroom",
+ "arms": {
+  "hook": "consequence",
+  "opener": "slam",
+  "length": "long",
+  "voice": "andrew",
+  "cta_mode": "playbook",
+  "slot": "1247"
+ }
+}
