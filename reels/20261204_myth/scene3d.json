@@ -11,17 +11,61 @@
   "Fourteen-plus label? Still maybe a kids' product.",
   "Say a seller labels a unicorn-print dresser fourteen plus, but the ads show young kids.",
   "The label counts only if that statement is reasonable. Packaging and ads count too.",
-  "So does how buyers commonly see it, and CPSC staff's age guidelines.",
+  "So does how consumers commonly see it, and CPSC staff's age guidelines.",
   "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
  ],
- "min_dur": [3.4, 5.0, 5.0, 4.6, 4.8],
- "caps": [
-  ["Labeled 14+?", "The label alone doesn't decide it.", "16 CFR 1200.2(a)(1)"],
-  ["Say: DRS-24-PNK", "Labeled 14+, but the ads show young kids.", "Fictional example"],
-  ["Factors 1 + 2", "Label counts if reasonable. Packaging and ads count too.", "16 CFR 1200.2(a)(1)(i)-(ii)"],
-  ["Factors 3 + 4", "How buyers see it, plus CPSC staff age guidelines.", "16 CFR 1200.2(a)(1)(iii)-(iv)"]
+ "min_dur": [
+  3.4,
+  5.0,
+  5.0,
+  4.6,
+  4.8
  ],
- "doc_lines": [["Label (if reasonable)", 2], ["Packaging + ads", 2], ["How buyers see it", 3], ["Age guidelines", 3]],
- "cta": ["Blocked right now?", "Forward the notice.", "Get your gap list in 24 hours.", "mzconsulting.agency"],
+ "caps": [
+  [
+   "Labeled 14+?",
+   "The label alone doesn't decide it.",
+   "16 CFR 1200.2(c)(1)"
+  ],
+  [
+   "Say: DRS-24-PNK",
+   "Labeled 14+, but the ads show young kids.",
+   "Fictional example"
+  ],
+  [
+   "Factors 1 + 2",
+   "Label counts if reasonable. Packaging and ads count too.",
+   "16 CFR 1200.2(a)(1)(i)-(ii)"
+  ],
+  [
+   "Factors 3 + 4",
+   "How consumers see it, plus CPSC staff age guidelines.",
+   "16 CFR 1200.2(a)(1)(iii)-(iv)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "Label (if reasonable)",
+   1
+  ],
+  [
+   "Packaging + ads",
+   1
+  ],
+  [
+   "How consumers see it",
+   2
+  ],
+  [
+   "Age guidelines",
+   2
+  ]
+ ],
+ "cta": [
+  "Blocked right now?",
+  "Forward the notice.",
+  "Get your gap list in 24 hours.",
+  "mzconsulting.agency"
+ ],
  "offer": "Get your gap list in 24 hours"
 }

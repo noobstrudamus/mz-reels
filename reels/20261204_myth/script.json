@@ -6,14 +6,14 @@
   "Fourteen-plus label? Still maybe a kids' product.",
   "Say a seller labels a unicorn-print dresser fourteen plus, but the ads show young kids.",
   "The label counts only if that statement is reasonable. Packaging and ads count too.",
-  "So does how buyers commonly see it, and CPSC staff's age guidelines.",
+  "So does how consumers commonly see it, and CPSC staff's age guidelines.",
   "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
  ],
  "caps": [
   [
    "Labeled 14+?",
    "The label alone doesn't decide it.",
-   "16 CFR 1200.2(a)(1)"
+   "16 CFR 1200.2(c)(1)"
   ],
   [
    "Say: DRS-24-PNK",
@@ -27,26 +27,26 @@
   ],
   [
    "Factors 3 + 4",
-   "How buyers see it, plus CPSC staff age guidelines.",
+   "How consumers see it, plus CPSC staff age guidelines.",
    "16 CFR 1200.2(a)(1)(iii)-(iv)"
   ]
  ],
  "doc_lines": [
   [
    "Label (if reasonable)",
-   2
+   1
   ],
   [
    "Packaging + ads",
+   1
+  ],
+  [
+   "How consumers see it",
    2
   ],
   [
-   "How buyers see it",
-   3
-  ],
-  [
    "Age guidelines",
-   3
+   2
   ]
  ],
  "cta": [
@@ -57,7 +57,7 @@
  ],
  "stamp": "MYTH",
  "visuals": "Bedroom set: dresser with fictional tag DRS-24-PNK, sheet titled \"Kids' product?\" on top; factor lines appear in scenes 3-4; drawers slide out in scene 4 (no tipping). Overlay stamp MYTH on the opening card only. End card GAP LIST set. Footnote: Illustrative example. Not legal advice.",
- "caption": "A 14+ label on a product doesn't settle whether it's a children's product.\nUnder 16 CFR 1200.2, a children's product is one designed or intended primarily for kids 12 or younger.\nFour factors decide that: the maker's statement, including the label, if it's reasonable; how it's packaged, displayed and advertised; whether consumers commonly see it as meant for kids 12 or under; and CPSC staff's Age Determination Guidelines.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#productcompliance #cpsc #amazonseller #privatelabel",
+ "caption": "A 14+ label on a product doesn't settle whether it's a children's product.\nUnder 16 CFR 1200.2, a children's product is one designed or intended primarily for kids 12 or younger.\nIt's decided by weighing four factors together, case by case: the maker's statement, including the label, if it's reasonable; how it's packaged, displayed and advertised; whether consumers commonly see it as meant for kids 12 or under; and CPSC staff's Age Determination Guidelines.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#productcompliance #cpsc #amazonseller #privatelabel",
  "pinned_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
  "tracking_link": "https://mzconsulting.agency/?src=ig_20261204_myth#contact",
  "sources": [
@@ -116,6 +116,15 @@
    "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
    "quote": "would need to be made on a case-by-case basis.",
    "as_of": "2026-11-18"
+  },
+  {
+   "id": "S8",
+   "cite": "16 CFR 1200.2(c)(1)",
+   "section": "16 CFR 1200.2(c)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "The manufacturer's label, in and of itself, is not considered to be determinative.",
+   "as_of": "2026-11-18"
   }
- ]
+ ],
+ "verifier": "Round 1 FAIL (cap 1 cite -> (c)(1) + S8; caption 'four factors decide' -> weighed together case by case; buyers -> consumers) -> fixes applied verbatim."
 }

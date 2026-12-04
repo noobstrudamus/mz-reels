@@ -1,0 +1,76 @@
+{
+ "frame": {
+  "type": "rule",
+  "tag": "The rule",
+  "quote": "Whether the product is represented in its packaging, display, promotion, or advertising as appropriate for use by children 12 years of age or younger.",
+  "cite": "16 CFR 1200.2(a)(1)(ii)",
+  "line": "Your ads count, not just the label."
+ },
+ "from_reel": "reels/20261204_myth",
+ "sources": [
+  {
+   "id": "S1",
+   "cite": "16 CFR 1200.2(a)(1)",
+   "section": "16 CFR 1200.2(a)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "a children's product means a consumer product designed or intended primarily for children 12 years of age or younger.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S2",
+   "cite": "16 CFR 1200.2(a)(1)",
+   "section": "16 CFR 1200.2(a)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "Whether a product is primarily intended for children 12 years of age or younger is determined by considering the four specified statutory factors.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S3",
+   "cite": "16 CFR 1200.2(a)(1)(i)",
+   "section": "16 CFR 1200.2(a)(1)(i)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "A statement by a manufacturer about the intended use of such product, including a label on such product if such statement is reasonable.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S4",
+   "cite": "16 CFR 1200.2(a)(1)(ii)",
+   "section": "16 CFR 1200.2(a)(1)(ii)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "Whether the product is represented in its packaging, display, promotion, or advertising as appropriate for use by children 12 years of age or younger.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S5",
+   "cite": "16 CFR 1200.2(a)(1)(iii)",
+   "section": "16 CFR 1200.2(a)(1)(iii)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "Whether the product is commonly recognized by consumers as being intended for use by a child 12 years of age or younger.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S6",
+   "cite": "16 CFR 1200.2(a)(1)(iv)",
+   "section": "16 CFR 1200.2(a)(1)(iv)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "The Age Determination Guidelines issued by the Commission staff in September 2002 and any successor to such guidelines.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S7",
+   "cite": "16 CFR 1200.2(a)(2)",
+   "section": "16 CFR 1200.2(a)(2)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "would need to be made on a case-by-case basis.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S8",
+   "cite": "16 CFR 1200.2(c)(1)",
+   "section": "16 CFR 1200.2(c)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1200/section-1200.2",
+   "quote": "The manufacturer's label, in and of itself, is not considered to be determinative.",
+   "as_of": "2026-11-18"
+  }
+ ]
+}
