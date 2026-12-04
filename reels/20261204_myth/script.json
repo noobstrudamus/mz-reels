@@ -56,7 +56,7 @@
   "mzconsulting.agency"
  ],
  "stamp": "MYTH",
- "visuals": "Bedroom set: dresser with fictional tag DRS-24-PNK, sheet titled \"Kids' product?\" on top; factor lines appear in scenes 3-4; drawers slide out in scene 4 (no tipping). Overlay stamp MYTH on the opening card only. End card GAP LIST set. Footnote: Illustrative example. Not legal advice.",
+ "visuals": "Bedroom set: dresser with fictional tag DRS-24-PNK, sheet titled \"Kids' product?\" on top; factor lines appear in scenes 2-3 (no check or fail marks); drawers slide out in scene 4 (no tipping). Overlay stamp MYTH on the opening card only. End card GAP LIST set. Footnote: Illustrative example. Not legal advice.",
  "caption": "A 14+ label on a product doesn't settle whether it's a children's product.\nUnder 16 CFR 1200.2, a children's product is one designed or intended primarily for kids 12 or younger.\nIt's decided by weighing four factors together, case by case: the maker's statement, including the label, if it's reasonable; how it's packaged, displayed and advertised; whether consumers commonly see it as meant for kids 12 or under; and CPSC staff's Age Determination Guidelines.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#productcompliance #cpsc #amazonseller #privatelabel",
  "pinned_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
  "tracking_link": "https://mzconsulting.agency/?src=ig_20261204_myth#contact",
@@ -126,5 +126,5 @@
    "as_of": "2026-11-18"
   }
  ],
- "verifier": "Round 1 FAIL (cap 1 cite -> (c)(1) + S8; caption 'four factors decide' -> weighed together case by case; buyers -> consumers) -> fixes applied verbatim."
+ "verifier": "Round 1 FAIL (cap 1 cite -> (c)(1) + S8; caption 'four factors decide' -> weighed together case by case; buyers -> consumers) -> fixes applied verbatim. Round 2 PASS (visuals text corrected)."
 }
