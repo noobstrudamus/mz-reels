@@ -4415,7 +4415,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-12-04T11:52:05Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261204_story_02",
   "date": "2026-12-04",
   "pillar": "story_02",
@@ -4424,7 +4424,9 @@
    "slot": "1247"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "18455623276123049",
+  "published_at": "2026-12-04T17:52:45Z"
  },
  {
   "id": "20261204_story_03",
@@ -4521,7 +4523,7 @@
   "caption": "A 14+ label on a product doesn't settle whether it's a children's product.\nUnder 16 CFR 1200.2, a children's product is one designed or intended primarily for kids 12 or younger.\nIt's decided by weighing four factors together, case by case: the maker's statement, including the label, if it's reasonable; how it's packaged, displayed and advertised; whether consumers commonly see it as meant for kids 12 or under; and CPSC staff's Age Determination Guidelines.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#productcompliance #cpsc #amazonseller #privatelabel",
   "first_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
   "created_at": "2026-12-04T13:56:04Z",
-  "status": "pending",
+  "status": "published",
   "reel": "reels/20261204_myth",
   "date": "2026-12-04",
   "pillar": "myth",
@@ -4535,6 +4537,9 @@
    "slot": "1247"
   },
   "src": "ig_20261204_myth",
-  "family": null
+  "family": null,
+  "media_id": "17932978464182141",
+  "published_at": "2026-12-04T17:52:45Z",
+  "first_comment_id": "18381058108241333"
  }
 ]
