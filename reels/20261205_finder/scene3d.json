@@ -1,0 +1,28 @@
+{
+ "id": "20261205_finder",
+ "format": "blender3d",
+ "set": "dock",
+ "mode": "checklist",
+ "beacon": "amber",
+ "voice": "en-US-AvaNeural",
+ "sku": "TOY-24-PLG",
+ "doc_title": "16 CFR 1505",
+ "stamp": "CHECK",
+ "vo": [
+  "Plug-in kids' toy? Don't miss this rule.",
+  "Part fifteen-oh-five covers kids' toys meant to run on a standard one-twenty-volt outlet.",
+  "Not covered: parts on thirty volts or less, mainly-adult articles, and video games.",
+  "Covered toys need instructions, with a note telling parents to check it for hazards.",
+  "Not sure which rules apply? Run the free CPSC finder. No account needed."
+ ],
+ "min_dur": [3.4, 5.0, 5.0, 4.8, 4.8],
+ "caps": [
+  ["Plug-in kids' toy?", "One CPSC rule to check: part 1505.", "16 CFR 1505.1(a)(1)"],
+  ["Covered", "Kids' articles run on 120-volt branch circuits.", "16 CFR 1505.1(a)(1)"],
+  ["Not covered", "Parts on 30 V or less, mainly-adult articles, video games.", "16 CFR 1505.1(a)(1)"],
+  ["Instructions", "Include a note telling parents to check for hazards.", "16 CFR 1505.3(b)(3)"]
+ ],
+ "doc_lines": [["120 V branch circuit", 1], ["Not: 30 V or less", 2], ["Not: video games", 2], ["Parent check note", 3]],
+ "cta": ["Not sure which rules apply?", "Free CPSC finder.", "See which rules apply. No account needed.", "mzconsulting.agency"],
+ "offer": "Free CPSC finder"
+}

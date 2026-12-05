@@ -1,0 +1,97 @@
+{
+ "id": "20261205_finder",
+ "format": "blender3d",
+ "topic": "Finder demo (electrical): 16 CFR 1505 scope for plug-in (120 V) kids' toys + exclusions + parent-check instruction statement",
+ "vo": [
+  "Plug-in kids' toy? Don't miss this rule.",
+  "Part fifteen-oh-five covers kids' toys meant to run on a standard one-twenty-volt outlet.",
+  "Not covered: parts on thirty volts or less, mainly-adult articles, and video games.",
+  "Covered toys need instructions, with a note telling parents to check it for hazards.",
+  "Not sure which rules apply? Run the free CPSC finder. No account needed."
+ ],
+ "caps": [
+  [
+   "Plug-in kids' toy?",
+   "One CPSC rule to check: part 1505.",
+   "16 CFR 1505.1(a)(1)"
+  ],
+  [
+   "Covered",
+   "Kids' articles run on 120-volt branch circuits.",
+   "16 CFR 1505.1(a)(1)"
+  ],
+  [
+   "Not covered",
+   "Parts on 30 V or less, mainly-adult articles, video games.",
+   "16 CFR 1505.1(a)(1)"
+  ],
+  [
+   "Instructions",
+   "Include a note telling parents to check for hazards.",
+   "16 CFR 1505.3(b)(3)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "120 V branch circuit",
+   1
+  ],
+  [
+   "Not: 30 V or less",
+   2
+  ],
+  [
+   "Not: video games",
+   2
+  ],
+  [
+   "Parent check note",
+   3
+  ]
+ ],
+ "cta": [
+  "Not sure which rules apply?",
+  "Free CPSC finder.",
+  "See which rules apply. No account needed.",
+  "mzconsulting.agency"
+ ],
+ "stamp": "CHECK",
+ "visuals": "Dock set: container with fictional tag TOY-24-PLG lands, steady amber caution light (no hold or release implied), crate with a sheet titled '16 CFR 1505'; lines appear in scenes 2-4 with no check or fail marks. Overlay stamp CHECK on the opening card only. End card FINDER set. Footnote: Illustrative example. Not legal advice.",
+ "caption": "Selling a kids' toy that plugs into the wall? There's a CPSC rule written for it.\n16 CFR part 1505 covers toys and other articles intended for children that are meant to run on nominal 120-volt branch circuits.\nIt doesn't cover components on circuits of 30 volts or less, articles designed mainly for adults that kids may use incidentally, or video games.\nCovered toys come with instructions, including a statement recommending that parents examine the toy periodically for hazards.\nFree CPSC Finder, no account: link in bio\n#amazonseller #cpsc #productcompliance #importing",
+ "pinned_comment": "Free CPSC Finder, no account: link in bio",
+ "tracking_link": "https://mzconsulting.agency/cpsc-compliance-finder?family=electrical&src=ig_20261205_finder",
+ "sources": [
+  {
+   "id": "S1",
+   "cite": "16 CFR 1505.1(a)(1)",
+   "section": "16 CFR 1505.1(a)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1505/section-1505.1",
+   "quote": "means any toy, game, or other article designed, labeled, advertised, or otherwise intended for use by children which is intended to be powered by electrical current from nominal 120 volt (110-125 v.) branch circuits.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S2",
+   "cite": "16 CFR 1505.1(a)(1)",
+   "section": "16 CFR 1505.1(a)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1505/section-1505.1",
+   "quote": "This definition does not include components which are powered by circuits of 30 volts r.m.s. (42.4 volts peak) or less, articles designed primarily for use by adults which may be used incidentally by children, or video games.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S3",
+   "cite": "16 CFR 1505.3(b)(3)",
+   "section": "16 CFR 1505.3(b)(3)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1505/section-1505.3",
+   "quote": "The instructions shall also contain a statement addressed to parents recommending that the toy be periodically examined for potential hazards and that any potentially hazardous parts be repaired or replaced.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S4",
+   "cite": "16 CFR 1505.3(b)(3)",
+   "section": "16 CFR 1505.3(b)(3)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1505/section-1505.3",
+   "quote": "Each toy shall be provided with adequate instructions that are easily understood by children of those ages for which the toy is intended.",
+   "as_of": "2026-11-18"
+  }
+ ]
+}
