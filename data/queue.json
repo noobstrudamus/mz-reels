@@ -4647,5 +4647,30 @@
   },
   "src": null,
   "family": null
+ },
+ {
+  "id": "20261208_finder",
+  "kind": "reel",
+  "container_id": "17921601057541034",
+  "slot_local": "14:47",
+  "slot_utc": "2026-12-08T19:47:00Z",
+  "caption": "Not every electric kids' toy falls under CPSC part 1505.\n16 CFR part 1505 covers toys and other articles intended for children that are meant to run on nominal 120-volt branch circuits.\nIt doesn't cover components on circuits of 30 volts or less, articles designed mainly for adults that kids may use incidentally, or video games.\nCovered toys must come with instructions, including a statement recommending that parents examine the toy periodically for hazards.\nFree CPSC Finder, no account: link in bio\n#amazonseller #cpsc #productcompliance #importing",
+  "first_comment": "Free CPSC Finder, no account: link in bio",
+  "created_at": "2026-12-08T13:08:14Z",
+  "status": "pending",
+  "reel": "reels/20261208_finder",
+  "date": "2026-12-08",
+  "pillar": "finder",
+  "cta": "finder",
+  "arms": {
+   "hook": "myth",
+   "opener": "slam",
+   "length": "long",
+   "voice": "ava",
+   "cta_mode": "playbook",
+   "slot": "1447"
+  },
+  "src": "ig_20261208_finder",
+  "family": "electrical"
  }
 ]
