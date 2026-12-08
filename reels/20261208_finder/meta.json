@@ -1,0 +1,17 @@
+{
+ "id": "20261208_finder",
+ "date": "2026-12-08",
+ "pillar": "finder",
+ "cta": "finder",
+ "family": "electrical",
+ "format": "blender3d",
+ "world": "blender_dock_amber",
+ "arms": {
+  "hook": "myth",
+  "opener": "slam",
+  "length": "long",
+  "voice": "ava",
+  "cta_mode": "playbook",
+  "slot": "1447"
+ }
+}
