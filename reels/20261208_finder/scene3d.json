@@ -12,7 +12,7 @@
   "Electric toy? Not every one is fifteen-oh-five.",
   "Part fifteen-oh-five covers kids' toys meant to run on a standard one-twenty-volt outlet.",
   "Not covered: parts on thirty volts or less, mainly-adult articles, and video games.",
-  "Covered toys need instructions, with a note telling parents to check it for hazards.",
+  "Covered toys need instructions advising parents to check them regularly for hazards.",
   "Not sure which rules apply? Run the free CPSC finder. No account needed."
  ],
  "min_dur": [
@@ -40,7 +40,7 @@
   ],
   [
    "Instructions",
-   "Include a note telling parents to check for hazards.",
+   "Recommend parents check the toy periodically for hazards.",
    "16 CFR 1505.3(b)(3)"
   ]
  ],

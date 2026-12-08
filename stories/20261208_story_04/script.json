@@ -1,0 +1,56 @@
+{
+ "frame": {
+  "type": "check",
+  "tag": "Check yours",
+  "headline": "Your toy file",
+  "items": [
+   {
+    "name": "Runs on 120 V?",
+    "ok": false
+   },
+   {
+    "name": "Parent check note?",
+    "ok": false
+   },
+   {
+    "name": "Video game?",
+    "ok": false
+   }
+  ]
+ },
+ "from_reel": "reels/20261208_finder",
+ "sources": [
+  {
+   "id": "S1",
+   "cite": "16 CFR 1505.1(a)(1)",
+   "section": "16 CFR 1505.1(a)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1505/section-1505.1",
+   "quote": "means any toy, game, or other article designed, labeled, advertised, or otherwise intended for use by children which is intended to be powered by electrical current from nominal 120 volt (110-125 v.) branch circuits.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S2",
+   "cite": "16 CFR 1505.1(a)(1)",
+   "section": "16 CFR 1505.1(a)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1505/section-1505.1",
+   "quote": "This definition does not include components which are powered by circuits of 30 volts r.m.s. (42.4 volts peak) or less, articles designed primarily for use by adults which may be used incidentally by children, or video games.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S3",
+   "cite": "16 CFR 1505.3(b)(3)",
+   "section": "16 CFR 1505.3(b)(3)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1505/section-1505.3",
+   "quote": "The instructions shall also contain a statement addressed to parents recommending that the toy be periodically examined for potential hazards and that any potentially hazardous parts be repaired or replaced.",
+   "as_of": "2026-11-18"
+  },
+  {
+   "id": "S4",
+   "cite": "16 CFR 1505.3(b)(3)",
+   "section": "16 CFR 1505.3(b)(3)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1505/section-1505.3",
+   "quote": "Each toy shall be provided with adequate instructions that are easily understood by children of those ages for which the toy is intended.",
+   "as_of": "2026-11-18"
+  }
+ ]
+}

@@ -6,7 +6,7 @@
   "Electric toy? Not every one is fifteen-oh-five.",
   "Part fifteen-oh-five covers kids' toys meant to run on a standard one-twenty-volt outlet.",
   "Not covered: parts on thirty volts or less, mainly-adult articles, and video games.",
-  "Covered toys need instructions, with a note telling parents to check it for hazards.",
+  "Covered toys need instructions advising parents to check them regularly for hazards.",
   "Not sure which rules apply? Run the free CPSC finder. No account needed."
  ],
  "caps": [
@@ -27,7 +27,7 @@
   ],
   [
    "Instructions",
-   "Include a note telling parents to check for hazards.",
+   "Recommend parents check the toy periodically for hazards.",
    "16 CFR 1505.3(b)(3)"
   ]
  ],
@@ -57,7 +57,7 @@
  ],
  "stamp": "MYTH",
  "visuals": "Dock set: container with fictional tag TOY-24-PLG lands, steady amber caution light (no hold or release implied), crate with a sheet titled '16 CFR 1505'; lines appear in scenes 2-4 with no check or fail marks. Overlay stamp MYTH on the opening card only. End card FINDER set. Footnote: Illustrative example. Not legal advice.",
- "caption": "Not every electric kids' toy falls under the same CPSC rule.\n16 CFR part 1505 covers toys and other articles intended for children that are meant to run on nominal 120-volt branch circuits.\nIt doesn't cover components on circuits of 30 volts or less, articles designed mainly for adults that kids may use incidentally, or video games.\nCovered toys come with instructions, including a statement recommending that parents examine the toy periodically for hazards.\nFree CPSC Finder, no account: link in bio\n#amazonseller #cpsc #productcompliance #importing",
+ "caption": "Not every electric kids' toy falls under CPSC part 1505.\n16 CFR part 1505 covers toys and other articles intended for children that are meant to run on nominal 120-volt branch circuits.\nIt doesn't cover components on circuits of 30 volts or less, articles designed mainly for adults that kids may use incidentally, or video games.\nCovered toys must come with instructions, including a statement recommending that parents examine the toy periodically for hazards.\nFree CPSC Finder, no account: link in bio\n#amazonseller #cpsc #productcompliance #importing",
  "pinned_comment": "Free CPSC Finder, no account: link in bio",
  "tracking_link": "https://mzconsulting.agency/cpsc-compliance-finder?family=electrical&src=ig_20261208_finder",
  "sources": [
@@ -94,5 +94,6 @@
    "as_of": "2026-11-18"
   }
  ],
- "note": "Reuses the 20261205_finder draft (never verified or published: verifier hit a usage limit); new hook per 12-08 plan (myth arm)."
+ "note": "Reuses the 20261205_finder draft (never verified or published: verifier hit a usage limit); new hook per 12-08 plan (myth arm).",
+ "verifier": "Round 1 FAIL (VO4/cap4 'telling' -> recommending/periodically; caption line 1 and 4 wording) -> fixes applied verbatim. Round 2 PASS."
 }
