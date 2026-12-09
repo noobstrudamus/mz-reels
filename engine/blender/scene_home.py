@@ -119,6 +119,16 @@ for i, z in enumerate((0.22, 0.5, 0.78, 1.06)):
 sku = kid(box("skutag", (0.505, 0.62, 0.95), (0.01, 0.2, 0.09), M["sheet"]))
 skt = text(T.get("sku", "DRS-24-WHT"), (0.512, 0.62, 0.935), 0.034, M["ink"], rot=(math.radians(90), 0, math.radians(90)))
 kid(skt)
+if T.get("prop") == "toybox":
+    # optional fictional toy package on the dresser top; the SKU moves to its front (no verdict marks on it)
+    sku.hide_render = True; skt.hide_render = True
+    tb = mat("toybox", (0.75, 0.08, 0.05), 0.6); lid = mat("toylid", (0.98, 0.78, 0.2), 0.5)
+    kid(box("toybox", (0.3, 0.78, 1.42), (0.36, 0.24, 0.26), tb))
+    kid(box("toyband", (0.3, 0.78, 1.51), (0.365, 0.245, 0.06), lid))
+    kid(box("toylabel", (0.3, 0.657, 1.39), (0.26, 0.004, 0.08), M["sheet"]))
+    kid(text(T.get("sku", "TOY-24-BLK"), (0.3, 0.653, 1.375), 0.034, M["ink"]))
+    for i, (bx, col) in enumerate(((0.1, (0.2, 0.45, 0.85)), (0.16, (0.25, 0.7, 0.35)))):
+        kid(box(f"block{i}", (bx + 0.05, 0.62, 1.32), (0.05, 0.05, 0.05), mat(f"blk{i}", col, 0.5)))
 # rule sheet on top: title + lines that pop in per scene (doc_lines)
 doc = box("doc", (-0.12, 0.74, 1.293), (0.46, 0.4, 0.004), M["paper"], rot=(0, 0, math.radians(6)))
 kid(doc)

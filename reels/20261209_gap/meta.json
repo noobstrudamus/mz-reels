@@ -1,0 +1,17 @@
+{
+ "id": "20261209_gap",
+ "date": "2026-12-09",
+ "pillar": "gap",
+ "cta": "gaplist",
+ "family": null,
+ "format": "blender3d",
+ "world": "blender_home_toybox",
+ "arms": {
+  "hook": "pain_quote",
+  "opener": "slam",
+  "length": "long",
+  "voice": "andrew",
+  "cta_mode": "playbook",
+  "slot": "1247"
+ }
+}

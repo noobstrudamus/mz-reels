@@ -1,0 +1,72 @@
+{
+ "id": "20261209_gap",
+ "format": "blender3d",
+ "set": "home",
+ "prop": "toybox",
+ "mode": "checklist",
+ "voice": "en-US-AndrewNeural",
+ "sku": "TOY-24-BLK",
+ "doc_title": "16 CFR 1500.19",
+ "stamp": "CHECK",
+ "vo": [
+  "Factory says certified? Check your box warning.",
+  "Say a seller ships a block set for ages three to under six, with small parts.",
+  "Federal rules say that toy must bear or contain a small-parts cautionary statement.",
+  "Not just the box: instructions packed with it, and bins for loose toys.",
+  "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
+ ],
+ "min_dur": [
+  3.4,
+  5.0,
+  5.0,
+  4.6,
+  4.8
+ ],
+ "caps": [
+  [
+   "Factory says certified?",
+   "Check the small-parts warning on the box.",
+   "16 CFR 1500.19(b)"
+  ],
+  [
+   "Say: TOY-24-BLK",
+   "Block set, ages 3 to under 6, has small parts.",
+   "Fictional example"
+  ],
+  [
+   "Cautionary statement",
+   "The toy must bear or contain it if it has a small part.",
+   "16 CFR 1500.19(b)(1)"
+  ],
+  [
+   "Not just the box",
+   "Packaging, instructions, bins for unpackaged toys.",
+   "16 CFR 1500.19(b)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "Ages 3 to under 6",
+   1
+  ],
+  [
+   "Has a small part",
+   1
+  ],
+  [
+   "Statement required",
+   2
+  ],
+  [
+   "Manuals + bins",
+   2
+  ]
+ ],
+ "cta": [
+  "Blocked right now?",
+  "Forward the notice.",
+  "Get your gap list in 24 hours.",
+  "mzconsulting.agency"
+ ],
+ "offer": "Get your gap list in 24 hours"
+}

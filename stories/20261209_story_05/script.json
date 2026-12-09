@@ -1,0 +1,52 @@
+{
+ "frame": {
+  "type": "cta",
+  "tag": "Gap list",
+  "headline": "Blocked right now?",
+  "line1": "Forward the notice.",
+  "line2": "Gap list in 24 hours. Link in bio."
+ },
+ "from_reel": "reels/20261209_gap",
+ "sources": [
+  {
+   "id": "S1",
+   "cite": "16 CFR 1500.19(b)(1)",
+   "section": "16 CFR 1500.19(b)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1500/section-1500.19",
+   "as_of": "2026-11-18",
+   "quote": "any article that is a toy or game intended for use by children who are at least three years old but less than six years of age shall bear or contain the following cautionary statement if the toy or game includes a small part"
+  },
+  {
+   "id": "S2",
+   "cite": "16 CFR 1500.19(b)",
+   "section": "16 CFR 1500.19(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1500/section-1500.19",
+   "as_of": "2026-11-18",
+   "quote": "the following articles are misbranded hazardous substances if their packaging, any descriptive material that accompanies them, and, if unpackaged and unlabeled, any bin in which they are held for sale, any container in which they are held for retail display, or any vending machine from which they are dispensed, fails to bear the labeling statements required in paragraphs (b) (1) through (4)"
+  },
+  {
+   "id": "S3",
+   "cite": "16 CFR 1500.19(a)(7)",
+   "section": "16 CFR 1500.19(a)(7)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1500/section-1500.19",
+   "as_of": "2026-11-18",
+   "quote": "Descriptive material means any discrete piece of written material separate from the label of the package that contains an instruction (whether written or otherwise) for the use of a product subject to these labeling requirements"
+  },
+  {
+   "id": "S3b",
+   "cite": "16 CFR 1500.19(a)(7)",
+   "section": "16 CFR 1500.19(a)(7)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1500/section-1500.19",
+   "as_of": "2026-11-18",
+   "quote": "Descriptive material \u201caccompanies\u201d a product subject to the labeling requirements when it is packaged with the product or when it is intended to be distributed with the product at the time of sale or delivery to the purchaser."
+  },
+  {
+   "id": "S4",
+   "cite": "16 CFR 1500.19(a)(8)",
+   "section": "16 CFR 1500.19(a)(8)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1500/section-1500.19",
+   "as_of": "2026-11-18",
+   "quote": "Bin and container for retail display mean containers in which multiple unpackaged and unlabeled items are held for direct selection by and sale to consumers."
+  }
+ ]
+}
