@@ -4717,7 +4717,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-12-09T11:52:59Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261209_story_02",
   "date": "2026-12-09",
   "pillar": "story_02",
@@ -4726,7 +4726,9 @@
    "slot": "1247"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "18658655374026258",
+  "published_at": "2026-12-09T17:52:48Z"
  },
  {
   "id": "20261209_story_03",
@@ -4797,7 +4799,7 @@
   "caption": "The factory's certificate won't put a warning on your box.\nSay a seller's block set is for ages 3 to under 6 and includes a small part.\nUnder 16 CFR 1500.19(b)(1), that toy must bear or contain a small-parts cautionary statement.\nPer 1500.19(b), the statement belongs on the packaging and on descriptive material that comes with it, such as instructions; loose, unlabeled toys need it on the bin they're sold from.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#amazonseller #cpsc #productcompliance #privatelabel",
   "first_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
   "created_at": "2026-12-09T12:37:34Z",
-  "status": "pending",
+  "status": "published",
   "reel": "reels/20261209_gap",
   "date": "2026-12-09",
   "pillar": "gap",
@@ -4811,6 +4813,9 @@
    "slot": "1247"
   },
   "src": "ig_20261209_gap",
-  "family": null
+  "family": null,
+  "media_id": "17898491391433884",
+  "published_at": "2026-12-09T17:52:48Z",
+  "first_comment_id": "18082632665755324"
  }
 ]
