@@ -1,0 +1,114 @@
+{
+ "id": "20261211_myth",
+ "format": "blender3d",
+ "topic": "Myth: tested once = covered forever. Fact: children's products need periodic third-party testing, by default at least once a year (1107.21(a)-(b)); a material change that could affect compliance needs new third-party tests and a new CPC (1107.23(a)).",
+ "vo": [
+  "Tested once? That's not forever.",
+  "Say a seller's kids' backpack passed lab tests at launch, and the factory kept shipping.",
+  "Kids' products need periodic third-party testing, by default at least once a year.",
+  "A material change that could affect compliance means new tests and a new certificate.",
+  "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
+ ],
+ "caps": [
+  [
+   "Tested once?",
+   "One test doesn't cover every batch forever.",
+   "16 CFR 1107.21(a)"
+  ],
+  [
+   "Say: BAG-24-KID",
+   "Kids' backpack, tested at launch, still shipping.",
+   "Fictional example"
+  ],
+  [
+   "Periodic testing",
+   "Third-party, by default at least once a year.",
+   "16 CFR 1107.21(a)-(b)"
+  ],
+  [
+   "Material change",
+   "Could affect compliance? New tests, new CPC.",
+   "16 CFR 1107.23(a)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "Periodic: third party",
+   1
+  ],
+  [
+   "At least yearly",
+   1
+  ],
+  [
+   "Material change",
+   2
+  ],
+  [
+   "Retest + new CPC",
+   2
+  ]
+ ],
+ "cta": [
+  "Blocked right now?",
+  "Forward the notice.",
+  "Get your gap list in 24 hours.",
+  "mzconsulting.agency"
+ ],
+ "kicker": "Tested once?",
+ "visuals": "Dock set, steady amber beacon; fictional BAG-24-KID crate with rule sheet 16 CFR 1107; no verdict marks, no logos.",
+ "caption": "One passing lab test doesn't settle a kids' product for good. 16 CFR 1107 says why.\nSay a seller's kids' backpack was tested at launch and the factory kept shipping it.\nUnder 16 CFR 1107.21, children's products need periodic testing by a third party conformity assessment body, at least once a year unless the production testing plan in (c), the ISO/IEC 17025 lab option in (d), or other CPSC regulations apply.\nAnd under 1107.23(a), a material change in design, manufacturing process or component sourcing that could affect compliance means new third-party testing and a new Children's Product Certificate.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#amazonseller #cpsc #productcompliance #importing",
+ "pinned_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
+ "tracking_link": "https://mzconsulting.agency/?src=ig_20261211_myth#contact",
+ "sources": [
+  {
+   "id": "S1",
+   "cite": "16 CFR 1107.21(a)",
+   "section": "16 CFR 1107.21(a)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "All manufacturers of children's products must conduct periodic testing. All periodic testing must be conducted by a third party conformity assessment body."
+  },
+  {
+   "id": "S2",
+   "cite": "16 CFR 1107.21(b)",
+   "section": "16 CFR 1107.21(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "A manufacturer must conduct periodic testing to ensure compliance with the applicable children's product safety rules at least once a year, except as otherwise provided in paragraphs (c), and (d) of this section or as provided in regulations under this title."
+  },
+  {
+   "id": "S3",
+   "cite": "16 CFR 1107.23(a)",
+   "section": "16 CFR 1107.23(a)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.23",
+   "as_of": "2026-11-18",
+   "quote": "If a children's product undergoes a material change in product design or manufacturing process, including the sourcing of component parts, which a manufacturer exercising due care knows, or should know, could affect the product's ability to comply with the applicable children's product safety rules, the manufacturer must submit a sufficient number of samples of the materially changed children's product for testing by a third party conformity assessment body and issue a new Children's Product Certificate."
+  },
+  {
+   "id": "S4",
+   "cite": "16 CFR 1107.21(b)(2)",
+   "section": "16 CFR 1107.21(b)(2)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "The testing interval may vary depending upon the specific children's product safety rules that apply to the children's product, but may not exceed one year."
+  },
+  {
+   "id": "S5",
+   "cite": "16 CFR 1107.21(c)(1)",
+   "section": "16 CFR 1107.21(c)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "the manufacturer must submit samples of its children's product to a third party conformity assessment body for periodic testing to the applicable children's product safety rules at least once every two years."
+  },
+  {
+   "id": "S6",
+   "cite": "16 CFR 1107.21(d)(1)",
+   "section": "16 CFR 1107.21(d)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "periodic tests by a third party conformity assessment body must be conducted at least once every three years."
+  }
+ ],
+ "verifier": "Round 1 FAIL (VO2/card 2 sub 'two years ago' implied overdue -> 'at launch'; sheet 'Default: once a year' -> 'At least yearly'; caption L2, L3 corrected; add S4-S6) -> fixes applied verbatim. Round 2 PASS."
+}

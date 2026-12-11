@@ -1,6 +1,6 @@
 One passing lab test doesn't settle a kids' product for good. 16 CFR 1107 says why.
-Say a seller's kids' backpack was tested two years ago and the factory kept shipping it.
-Under 16 CFR 1107.21, children's products need periodic testing by a third party conformity assessment body, at least once a year unless the production-testing or testing-laboratory options in (c) or (d) apply.
+Say a seller's kids' backpack was tested at launch and the factory kept shipping it.
+Under 16 CFR 1107.21, children's products need periodic testing by a third party conformity assessment body, at least once a year unless the production testing plan in (c), the ISO/IEC 17025 lab option in (d), or other CPSC regulations apply.
 And under 1107.23(a), a material change in design, manufacturing process or component sourcing that could affect compliance means new third-party testing and a new Children's Product Certificate.
 Blocked right now? Forward the notice, gap list in 24h: link in bio
 #amazonseller #cpsc #productcompliance #importing

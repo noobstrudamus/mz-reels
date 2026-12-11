@@ -1,0 +1,17 @@
+{
+ "id": "20261211_myth",
+ "date": "2026-12-11",
+ "pillar": "myth",
+ "cta": "gaplist",
+ "family": null,
+ "format": "blender3d",
+ "world": "blender_dock_amber",
+ "arms": {
+  "hook": "myth",
+  "opener": "kicker",
+  "length": "long",
+  "voice": "andrew",
+  "cta_mode": "playbook",
+  "slot": "1547"
+ }
+}

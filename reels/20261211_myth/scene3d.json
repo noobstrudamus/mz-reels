@@ -10,7 +10,7 @@
  "kicker": "Tested once?",
  "vo": [
   "Tested once? That's not forever.",
-  "Say a seller's kids' backpack passed lab tests two years ago, and the factory kept shipping.",
+  "Say a seller's kids' backpack passed lab tests at launch, and the factory kept shipping.",
   "Kids' products need periodic third-party testing, by default at least once a year.",
   "A material change that could affect compliance means new tests and a new certificate.",
   "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
@@ -30,7 +30,7 @@
   ],
   [
    "Say: BAG-24-KID",
-   "Kids' backpack, tested two years ago, still shipping.",
+   "Kids' backpack, tested at launch, still shipping.",
    "Fictional example"
   ],
   [
@@ -50,7 +50,7 @@
    1
   ],
   [
-   "Default: once a year",
+   "At least yearly",
    1
   ],
   [

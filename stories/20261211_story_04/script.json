@@ -1,0 +1,60 @@
+{
+ "frame": {
+  "type": "rule",
+  "tag": "Max interval",
+  "quote": "The testing interval may vary depending upon the specific children's product safety rules that apply to the children's product, but may not exceed one year.",
+  "cite": "16 CFR 1107.21(b)(2)",
+  "line": "Under 1107.21(b): no more than a year."
+ },
+ "from_reel": "reels/20261211_myth",
+ "sources": [
+  {
+   "id": "S1",
+   "cite": "16 CFR 1107.21(a)",
+   "section": "16 CFR 1107.21(a)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "All manufacturers of children's products must conduct periodic testing. All periodic testing must be conducted by a third party conformity assessment body."
+  },
+  {
+   "id": "S2",
+   "cite": "16 CFR 1107.21(b)",
+   "section": "16 CFR 1107.21(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "A manufacturer must conduct periodic testing to ensure compliance with the applicable children's product safety rules at least once a year, except as otherwise provided in paragraphs (c), and (d) of this section or as provided in regulations under this title."
+  },
+  {
+   "id": "S3",
+   "cite": "16 CFR 1107.23(a)",
+   "section": "16 CFR 1107.23(a)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.23",
+   "as_of": "2026-11-18",
+   "quote": "If a children's product undergoes a material change in product design or manufacturing process, including the sourcing of component parts, which a manufacturer exercising due care knows, or should know, could affect the product's ability to comply with the applicable children's product safety rules, the manufacturer must submit a sufficient number of samples of the materially changed children's product for testing by a third party conformity assessment body and issue a new Children's Product Certificate."
+  },
+  {
+   "id": "S4",
+   "cite": "16 CFR 1107.21(b)(2)",
+   "section": "16 CFR 1107.21(b)(2)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "The testing interval may vary depending upon the specific children's product safety rules that apply to the children's product, but may not exceed one year."
+  },
+  {
+   "id": "S5",
+   "cite": "16 CFR 1107.21(c)(1)",
+   "section": "16 CFR 1107.21(c)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "the manufacturer must submit samples of its children's product to a third party conformity assessment body for periodic testing to the applicable children's product safety rules at least once every two years."
+  },
+  {
+   "id": "S6",
+   "cite": "16 CFR 1107.21(d)(1)",
+   "section": "16 CFR 1107.21(d)(1)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1107/section-1107.21",
+   "as_of": "2026-11-18",
+   "quote": "periodic tests by a third party conformity assessment body must be conducted at least once every three years."
+  }
+ ]
+}
