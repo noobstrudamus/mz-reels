@@ -52,6 +52,8 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .url{position:absolute;left:64px;top:930px;background:#ffcf3f;border-radius:40px;padding:18px 34px;font:800 44px A;color:#14161c}
 .tag{position:absolute;left:64px;top:1110px;width:520px;background:#f5ecd6;border-radius:18px;padding:26px 30px;font:500 32px/1.3 P;color:#1d2230;border-bottom:8px solid #ffcf3f}
 .stamp{position:absolute;left:90px;top:1230px;transform:rotate(-8deg);border:12px solid #e11d48;color:#e11d48;font:800 120px A;padding:6px 34px;border-radius:18px;background:rgba(255,255,255,.08);letter-spacing:4px}
+.kick{position:absolute;inset:0;background:rgba(6,10,24,.78)}
+.kt{position:absolute;left:64px;right:64px;top:640px;font:800 150px/1.0 A;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)}
 .tag b{display:block;font:800 22px A;letter-spacing:4px;margin-bottom:8px}
 </style></head><body>BODY</body></html>"""
 
@@ -73,6 +75,8 @@ def overlays(s, out):
     pages.append(OVL.replace("BODY", f'<div class=card></div>{logo}<div class=ch>{c[0]}</div><div class=c1>{c[1]}</div>'
                  f'<div class=c2>{c[2]}</div><div class=url>{c[3]}</div><div class=tag><b>M&amp;Z CONSULTING</b>'
                  f'It\'s almost never the product. It\'s the file.</div>{foot}'))
+    if s.get("kicker"):  # opener 'kicker': full-screen line for the first second (offer band stays visible)
+        pages.append(OVL.replace("BODY", f'<div class=kick></div>{logo}<div class=kt>{s["kicker"]}</div>{band}{foot}'))
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--no-sandbox"], **({"executable_path": "/opt/pw-browsers/chromium"} if Path("/opt/pw-browsers/chromium").exists() else {}))
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
@@ -87,6 +91,7 @@ def finish(p):
     times, starts, total = tm["times"], tm["starts"], tm["times"][-1]
     overlays(s, out)
     ov = [Image.open(out / f"ovl_{i}.png").convert("RGBA") for i in range(5)]
+    kick = Image.open(out / "ovl_5.png").convert("RGBA") if s.get("kicker") else None
     n_frames = int(round(total * FPS)) + 1
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "png", "-i", "-",
                             "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "30",
@@ -97,6 +102,8 @@ def finish(p):
         base = Image.open(fp).convert("RGBA").resize((1080, 1920), Image.LANCZOS)
         sec = (k - 1) / FPS; sc = max(i for i in range(5) if times[i] <= sec + 1e-6)
         o = ov[sc]; fade = min(1.0, (sec - times[sc]) / 0.3) if sc < 4 or True else 1.0
+        if kick is not None and sec < 1.0:
+            o, fade = kick, 1.0
         if fade < 1.0:
             o = o.copy(); o.putalpha(o.getchannel("A").point(lambda a: int(a * fade)))
         base.alpha_composite(o)

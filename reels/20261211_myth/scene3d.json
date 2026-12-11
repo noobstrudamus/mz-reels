@@ -1,0 +1,72 @@
+{
+ "id": "20261211_myth",
+ "format": "blender3d",
+ "set": "dock",
+ "mode": "checklist",
+ "beacon": "amber",
+ "voice": "en-US-AndrewNeural",
+ "sku": "BAG-24-KID",
+ "doc_title": "16 CFR 1107",
+ "kicker": "Tested once?",
+ "vo": [
+  "Tested once? That's not forever.",
+  "Say a seller's kids' backpack passed lab tests two years ago, and the factory kept shipping.",
+  "Kids' products need periodic third-party testing, by default at least once a year.",
+  "A material change that could affect compliance means new tests and a new certificate.",
+  "Blocked right now? Forward the notice. Get your gap list in twenty-four hours."
+ ],
+ "min_dur": [
+  3.4,
+  5.0,
+  5.0,
+  4.8,
+  4.8
+ ],
+ "caps": [
+  [
+   "Tested once?",
+   "One test doesn't cover every batch forever.",
+   "16 CFR 1107.21(a)"
+  ],
+  [
+   "Say: BAG-24-KID",
+   "Kids' backpack, tested two years ago, still shipping.",
+   "Fictional example"
+  ],
+  [
+   "Periodic testing",
+   "Third-party, by default at least once a year.",
+   "16 CFR 1107.21(a)-(b)"
+  ],
+  [
+   "Material change",
+   "Could affect compliance? New tests, new CPC.",
+   "16 CFR 1107.23(a)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "Periodic: third party",
+   1
+  ],
+  [
+   "Default: once a year",
+   1
+  ],
+  [
+   "Material change",
+   2
+  ],
+  [
+   "Retest + new CPC",
+   2
+  ]
+ ],
+ "cta": [
+  "Blocked right now?",
+  "Forward the notice.",
+  "Get your gap list in 24 hours.",
+  "mzconsulting.agency"
+ ],
+ "offer": "Get your gap list in 24 hours"
+}
