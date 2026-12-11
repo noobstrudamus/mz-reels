@@ -4923,5 +4923,30 @@
   },
   "src": null,
   "family": null
+ },
+ {
+  "id": "20261211_myth",
+  "kind": "reel",
+  "container_id": "17921984127541034",
+  "slot_local": "15:47",
+  "slot_utc": "2026-12-11T20:47:00Z",
+  "caption": "One passing lab test doesn't settle a kids' product for good. 16 CFR 1107 says why.\nSay a seller's kids' backpack was tested at launch and the factory kept shipping it.\nUnder 16 CFR 1107.21, children's products need periodic testing by a third party conformity assessment body, at least once a year unless the production testing plan in (c), the ISO/IEC 17025 lab option in (d), or other CPSC regulations apply.\nAnd under 1107.23(a), a material change in design, manufacturing process or component sourcing that could affect compliance means new third-party testing and a new Children's Product Certificate.\nBlocked right now? Forward the notice, gap list in 24h: link in bio\n#amazonseller #cpsc #productcompliance #importing",
+  "first_comment": "Blocked right now? Forward the notice, gap list in 24h: link in bio",
+  "created_at": "2026-12-11T12:23:25Z",
+  "status": "pending",
+  "reel": "reels/20261211_myth",
+  "date": "2026-12-11",
+  "pillar": "myth",
+  "cta": "gaplist",
+  "arms": {
+   "hook": "myth",
+   "opener": "kicker",
+   "length": "long",
+   "voice": "andrew",
+   "cta_mode": "playbook",
+   "slot": "1547"
+  },
+  "src": "ig_20261211_myth",
+  "family": null
  }
 ]
