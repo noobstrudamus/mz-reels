@@ -5037,7 +5037,7 @@
   "caption": "",
   "first_comment": "",
   "created_at": "2026-12-12T12:12:14Z",
-  "status": "pending",
+  "status": "published",
   "reel": "stories/20261212_story_04",
   "date": "2026-12-12",
   "pillar": "story_04",
@@ -5046,7 +5046,9 @@
    "slot": "1547"
   },
   "src": null,
-  "family": null
+  "family": null,
+  "media_id": "17905274535388794",
+  "published_at": "2026-12-12T20:52:39Z"
  },
  {
   "id": "20261212_story_05",
