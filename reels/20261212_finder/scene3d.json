@@ -1,0 +1,72 @@
+{
+ "id": "20261212_finder",
+ "format": "blender3d",
+ "set": "home",
+ "prop": "toybox",
+ "mode": "checklist",
+ "voice": "en-US-AvaNeural",
+ "sku": "TOY-24-DUK",
+ "doc_title": "16 CFR 1307",
+ "stamp": "CHECK",
+ "vo": [
+  "Kids' toy? Three phthalate checks first.",
+  "One: toys for kids twelve and under, and child care articles for ages three and under.",
+  "Two: eight listed phthalates, each one capped at zero point one percent.",
+  "Three: the limits apply to plasticized component parts too.",
+  "Not sure which rules apply? Run the free CPSC finder. No account needed."
+ ],
+ "min_dur": [
+  3.4,
+  5.2,
+  4.4,
+  4.2,
+  4.8
+ ],
+ "caps": [
+  [
+   "Kids' toy?",
+   "Three phthalate checks before you sell.",
+   "16 CFR 1307.3"
+  ],
+  [
+   "1. Who it covers",
+   "Toys for 12 and under, child care items for 3 and under.",
+   "16 CFR 1307.2(a)-(b)"
+  ],
+  [
+   "2. Eight phthalates",
+   "Over 0.1 percent of any listed one is prohibited.",
+   "16 CFR 1307.3(a)-(b)"
+  ],
+  [
+   "3. Component parts",
+   "Applies to plasticized component parts too.",
+   "16 CFR 1307.3(c)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "Toys: 12 & under",
+   1
+  ],
+  [
+   "Care: 3 & under",
+   1
+  ],
+  [
+   "8 listed: max 0.1%",
+   2
+  ],
+  [
+   "Parts count too",
+   2
+  ]
+ ],
+ "cta": [
+  "Not sure which rules apply?",
+  "Free CPSC finder.",
+  "See which rules apply. No account needed.",
+  "mzconsulting.agency"
+ ],
+ "offer": "Free CPSC finder"
+}
