@@ -1,0 +1,122 @@
+{
+ "id": "20261212_finder",
+ "format": "blender3d",
+ "topic": "Finder demo, children's product family: phthalates in children's toys and child care articles (16 CFR 1307): scope, eight listed phthalates over 0.1% prohibited, accessible component parts (1307.3(c) with 1199.1(b)).",
+ "vo": [
+  "Kids' toy? Three phthalate checks first.",
+  "One: toys for kids twelve and under, and child care articles for ages three and under.",
+  "Two: eight listed phthalates, each one capped at zero point one percent.",
+  "Three: the limits apply to accessible component parts too.",
+  "Not sure which rules apply? Run the free CPSC finder. No account needed."
+ ],
+ "caps": [
+  [
+   "Kids' toy?",
+   "Three phthalate checks before you import or sell.",
+   "16 CFR 1307.3"
+  ],
+  [
+   "1. Who it covers",
+   "Toys for 12 and under, child care articles for 3 and under.",
+   "16 CFR 1307.2(a)-(b)"
+  ],
+  [
+   "2. Eight phthalates",
+   "Over 0.1 percent of any listed one is prohibited.",
+   "16 CFR 1307.3(a)-(b)"
+  ],
+  [
+   "3. Component parts",
+   "Applies to accessible component parts too.",
+   "16 CFR 1307.3(c), 1199.1(b)"
+  ]
+ ],
+ "doc_lines": [
+  [
+   "Toys: 12 & under",
+   1
+  ],
+  [
+   "Care: 3 & under",
+   1
+  ],
+  [
+   "8 listed: max 0.1%",
+   2
+  ],
+  [
+   "Accessible parts",
+   2
+  ]
+ ],
+ "cta": [
+  "Not sure which rules apply?",
+  "Free CPSC finder.",
+  "See which rules apply. No account needed.",
+  "mzconsulting.agency"
+ ],
+ "stamp": "CHECK",
+ "visuals": "Home set: dresser with fictional toy package TOY-24-DUK and two blocks; rule sheet 16 CFR 1307; no verdict marks, no logos.",
+ "caption": "Phthalates in kids' toys: three checks under 16 CFR 1307.\nThe rule covers children's toys (for a child 12 or younger) and child care articles (sleep, feeding, sucking or teething for kids 3 and younger).\nIt prohibits more than 0.1 percent of any of eight listed phthalates: DEHP, DBP, BBP, DINP, DIBP, DPENP, DHEXP and DCHP.\nAnd the limits apply to accessible component parts, plasticized or made of materials that may contain phthalates; sealed, inaccessible parts are excluded.\nFree CPSC Finder, no account: link in bio\n#amazonseller #cpsc #productcompliance #privatelabel",
+ "pinned_comment": "Free CPSC Finder, no account: link in bio",
+ "tracking_link": "https://mzconsulting.agency/cpsc-compliance-finder?family=childrens_product&src=ig_20261212_finder",
+ "sources": [
+  {
+   "id": "S1",
+   "cite": "16 CFR 1307.2(a)",
+   "section": "16 CFR 1307.2(a)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.2",
+   "as_of": "2026-11-18",
+   "quote": "Children's toy means a consumer product designed or intended by the manufacturer for a child 12 years of age or younger for use by the child when the child plays."
+  },
+  {
+   "id": "S2",
+   "cite": "16 CFR 1307.2(b)",
+   "section": "16 CFR 1307.2(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.2",
+   "as_of": "2026-11-18",
+   "quote": "Child care article means a consumer product designed or intended by the manufacturer to facilitate sleep or the feeding of children age 3 and younger, or to help such children with sucking or teething."
+  },
+  {
+   "id": "S3",
+   "cite": "16 CFR 1307.3(a)",
+   "section": "16 CFR 1307.3(a)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.3",
+   "as_of": "2026-11-18",
+   "quote": "any children's toy or child care article that contains concentrations of more than 0.1 percent of di-(2-ethylhexyl) phthalate (DEHP) , dibutyl phthalate (DBP), or benzyl butyl phthalate (BBP) is prohibited."
+  },
+  {
+   "id": "S4",
+   "cite": "16 CFR 1307.3(b)",
+   "section": "16 CFR 1307.3(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.3",
+   "as_of": "2026-11-18",
+   "quote": "any children's toy or child care article that contains concentrations of more than 0.1 percent of diisononyl phthalate (DINP), diisobutyl phthalate (DIBP), di- n -pentyl phthalate (DPENP), di- n -hexyl phthalate (DHEXP), or dicyclohexyl phthalate (DCHP) is prohibited."
+  },
+  {
+   "id": "S5",
+   "cite": "16 CFR 1307.3(c)",
+   "section": "16 CFR 1307.3(c)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.3",
+   "as_of": "2026-11-18",
+   "quote": "the restrictions stated in paragraphs (a) and (b) of this section apply to any plasticized component part of a children's toy or child care article or any other component part of a children's toy or child care article that is made of other materials that may contain phthalates."
+  },
+  {
+   "id": "S6",
+   "cite": "16 CFR 1199.1(b)",
+   "section": "16 CFR 1199.1(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1199/section-1199.1",
+   "as_of": "2026-11-18",
+   "quote": "Section 108(d) of the CPSIA provides that the prohibitions in paragraph (a) of this section do not apply to component parts of a children's toy or child care article that are not accessible to children through normal and reasonably foreseeable use and abuse of such product"
+  },
+  {
+   "id": "S7",
+   "cite": "16 CFR 1307.1",
+   "section": "16 CFR 1307.1",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.1",
+   "as_of": "2026-11-18",
+   "quote": "This part prohibits the manufacture for sale, offer for sale, distribution in commerce or importation into the United States of any children's toy or child care article containing any of the phthalates specified in \u00a7 1307.3."
+  }
+ ],
+ "verifier": "Round 1 FAIL (component parts overclaimed without 1199.1(b) inaccessible-parts exclusion -> 'accessible component parts' in VO4/card 4/sheet/caption L4; card 1 sub 'import or sell'; card 2 sub 'child care articles'; add S6, S7) -> fixes applied verbatim. Round 2 PASS (S6 quotes 1199.1(b) only)."
+}

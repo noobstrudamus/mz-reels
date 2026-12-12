@@ -12,7 +12,7 @@
   "Kids' toy? Three phthalate checks first.",
   "One: toys for kids twelve and under, and child care articles for ages three and under.",
   "Two: eight listed phthalates, each one capped at zero point one percent.",
-  "Three: the limits apply to plasticized component parts too.",
+  "Three: the limits apply to accessible component parts too.",
   "Not sure which rules apply? Run the free CPSC finder. No account needed."
  ],
  "min_dur": [
@@ -25,12 +25,12 @@
  "caps": [
   [
    "Kids' toy?",
-   "Three phthalate checks before you sell.",
+   "Three phthalate checks before you import or sell.",
    "16 CFR 1307.3"
   ],
   [
    "1. Who it covers",
-   "Toys for 12 and under, child care items for 3 and under.",
+   "Toys for 12 and under, child care articles for 3 and under.",
    "16 CFR 1307.2(a)-(b)"
   ],
   [
@@ -40,8 +40,8 @@
   ],
   [
    "3. Component parts",
-   "Applies to plasticized component parts too.",
-   "16 CFR 1307.3(c)"
+   "Applies to accessible component parts too.",
+   "16 CFR 1307.3(c), 1199.1(b)"
   ]
  ],
  "doc_lines": [
@@ -58,7 +58,7 @@
    2
   ],
   [
-   "Parts count too",
+   "Accessible parts",
    2
   ]
  ],

@@ -1,0 +1,68 @@
+{
+ "frame": {
+  "type": "promo",
+  "tag": "New reel",
+  "headline": "Kids' toy?",
+  "stamp": "CHECK",
+  "line": "Three phthalate checks before you import or sell. New reel today."
+ },
+ "from_reel": "reels/20261212_finder",
+ "sources": [
+  {
+   "id": "S1",
+   "cite": "16 CFR 1307.2(a)",
+   "section": "16 CFR 1307.2(a)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.2",
+   "as_of": "2026-11-18",
+   "quote": "Children's toy means a consumer product designed or intended by the manufacturer for a child 12 years of age or younger for use by the child when the child plays."
+  },
+  {
+   "id": "S2",
+   "cite": "16 CFR 1307.2(b)",
+   "section": "16 CFR 1307.2(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.2",
+   "as_of": "2026-11-18",
+   "quote": "Child care article means a consumer product designed or intended by the manufacturer to facilitate sleep or the feeding of children age 3 and younger, or to help such children with sucking or teething."
+  },
+  {
+   "id": "S3",
+   "cite": "16 CFR 1307.3(a)",
+   "section": "16 CFR 1307.3(a)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.3",
+   "as_of": "2026-11-18",
+   "quote": "any children's toy or child care article that contains concentrations of more than 0.1 percent of di-(2-ethylhexyl) phthalate (DEHP) , dibutyl phthalate (DBP), or benzyl butyl phthalate (BBP) is prohibited."
+  },
+  {
+   "id": "S4",
+   "cite": "16 CFR 1307.3(b)",
+   "section": "16 CFR 1307.3(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.3",
+   "as_of": "2026-11-18",
+   "quote": "any children's toy or child care article that contains concentrations of more than 0.1 percent of diisononyl phthalate (DINP), diisobutyl phthalate (DIBP), di- n -pentyl phthalate (DPENP), di- n -hexyl phthalate (DHEXP), or dicyclohexyl phthalate (DCHP) is prohibited."
+  },
+  {
+   "id": "S5",
+   "cite": "16 CFR 1307.3(c)",
+   "section": "16 CFR 1307.3(c)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.3",
+   "as_of": "2026-11-18",
+   "quote": "the restrictions stated in paragraphs (a) and (b) of this section apply to any plasticized component part of a children's toy or child care article or any other component part of a children's toy or child care article that is made of other materials that may contain phthalates."
+  },
+  {
+   "id": "S6",
+   "cite": "16 CFR 1199.1(b)",
+   "section": "16 CFR 1199.1(b)",
+   "url": "https://www.ecfr.gov/current/title-16/part-1199/section-1199.1",
+   "as_of": "2026-11-18",
+   "quote": "Section 108(d) of the CPSIA provides that the prohibitions in paragraph (a) of this section do not apply to component parts of a children's toy or child care article that are not accessible to children through normal and reasonably foreseeable use and abuse of such product"
+  },
+  {
+   "id": "S7",
+   "cite": "16 CFR 1307.1",
+   "section": "16 CFR 1307.1",
+   "url": "https://www.ecfr.gov/current/title-16/part-1307/section-1307.1",
+   "as_of": "2026-11-18",
+   "quote": "This part prohibits the manufacture for sale, offer for sale, distribution in commerce or importation into the United States of any children's toy or child care article containing any of the phthalates specified in \u00a7 1307.3."
+  }
+ ]
+}

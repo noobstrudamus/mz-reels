@@ -1,0 +1,17 @@
+{
+ "id": "20261212_finder",
+ "date": "2026-12-12",
+ "pillar": "finder",
+ "cta": "finder",
+ "family": "childrens_product",
+ "format": "blender3d",
+ "world": "blender_home_toybox",
+ "arms": {
+  "hook": "listicle",
+  "opener": "slam",
+  "length": "long",
+  "voice": "ava",
+  "cta_mode": "playbook",
+  "slot": "0847"
+ }
+}
